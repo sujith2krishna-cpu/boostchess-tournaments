@@ -1,6 +1,6 @@
 {
   "source": "ksca",
-  "found": 25,
+  "found": 26,
   "listing": {
     "ksca-6967": "be35a55b3a1a",
     "ksca-7226": "5f31148a5fbd",
@@ -13,6 +13,7 @@
     "ksca-7206": "e2f5be43a944",
     "ksca-7294": "a2afd33eb1a5",
     "ksca-7314": "30ef51b68bd0",
+    "ksca-7402": "4df728375186",
     "ksca-7163": "5da52b4c23c3",
     "ksca-7345": "f6763adebb14",
     "ksca-7199": "173cc58de23a",
@@ -151,6 +152,11 @@
       "ksca-7345": {
         "sig": "f6763adebb14",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Revised-7th-BKCC-Open-Age-Category-Rapid-Tournament-19th-December-2026-2.pdf-2.pdf",
+        "register_url": null
+      },
+      "ksca-7402": {
+        "sig": "4df728375186",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/STATE-LEVEL-SCHOOL-EVENT-123.pdf",
         "register_url": null
       }
     }
@@ -1069,6 +1075,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "ksca-7402",
+      "codes": [],
+      "name": "2nd BRDCA State Level Inter School Chess Tournament 2026",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "place_text": "Sri Manjunath Kalyana Mantapa, Katamnallur Gate, Whitefield-Hoskote Main Road, Bangalore.",
+      "state": "Karnataka",
+      "city": "Bangalore",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/STATE-LEVEL-SCHOOL-EVENT-123.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/2nd-brdca-state-level-inter-school-chess-tournament-2026/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/2nd-brdca-state-level-inter-school-chess-tournament-2026/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7402",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "Monthly Tournaments"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
       "gone_from_source": false,
       "cancelled": false,

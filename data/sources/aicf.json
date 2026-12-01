@@ -1,6 +1,6 @@
 {
   "source": "aicf",
-  "found": 454,
+  "found": 455,
   "listing": {},
   "events": [
     {
@@ -21628,6 +21628,64 @@
       "overridden": null
     },
     {
+      "id": "aicf-511685",
+      "codes": [
+        "511685"
+      ],
+      "name": "Punith Rajkumar Cup Open rapid FIDE rating Chess tournament",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "place_text": "Karnataka",
+      "state": "Karnataka",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://aicf.in/wp-content/uploads/2026/12/1003066513.pdf",
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-511685",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "aicf-510446",
       "codes": [
         "510446"
@@ -22215,7 +22273,7 @@
       "state": "Assam",
       "city": "Dibrugarh",
       "country": "IN",
-      "brochure_url": "https://aicf.in/wp-content/uploads/2026/09/10th-Kurukshetra-Brochure-1.pdf",
+      "brochure_url": "https://aicf.in/wp-content/uploads/2026/12/10th-Kurukshetra-Revised-Final.pdf",
       "source": "aicf",
       "source_url": "https://aicf.in/all-events/",
       "sources": [
