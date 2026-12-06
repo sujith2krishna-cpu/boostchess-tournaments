@@ -1,6 +1,6 @@
 {
   "source": "chessfee",
-  "found": 12,
+  "found": 14,
   "listing": {
     "https://www.chessfee.com/tmt_details.php?id=1859": "427d1e00ed07",
     "https://www.chessfee.com/tmt_details.php?id=1881": "8fc5d1d38322",
@@ -10,10 +10,12 @@
     "https://www.chessfee.com/tmt_details.php?id=1883": "af28c4290999",
     "https://www.chessfee.com/tmt_details.php?id=1884": "003594d7e841",
     "https://www.chessfee.com/tmt_details.php?id=1882": "c3941b9f59e7",
+    "https://www.chessfee.com/tmt_details.php?id=1886": "bec8cc889665",
+    "https://www.chessfee.com/tmt_details.php?id=1885": "09f66f43a76a",
     "https://www.chessfee.com/tmt_details.php?id=1876": "2d67432c8d40",
     "https://www.chessfee.com/tmt_details.php?id=1878": "1fbf445cd932",
-    "https://www.chessfee.com/tmt_details.php?id=1880": "8174c25833b3",
-    "https://www.chessfee.com/tmt_details.php?id=1872": "3c93d927d6a5"
+    "https://www.chessfee.com/tmt_details.php?id=1880": "042c6ad9d957",
+    "https://www.chessfee.com/tmt_details.php?id=1872": "f8ff8a304e84"
   },
   "events": [
     {
@@ -2088,6 +2090,122 @@
         "girls": null,
         "categories": [
           "DISTRICT LEVEL - KANCHIPURAM Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1886",
+      "codes": [],
+      "name": "46th SRI SIDDI VINAYAKA TROPHY Age Category Rapid Chess Tournament 2026 – 27 Dec",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "SMS English Medium School, Brahmavar, Udupi.",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/46th%20SSV%20Trophy%20Chess%20Fee.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1886",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1886",
+          "register_url": "https://www.chessfee.com/treg.php?id=1886"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1886",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1886",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "SRI SIDDI VINAYAKA CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Open & Age Category Rapid Chess Tournament"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1885",
+      "codes": [],
+      "name": "1st KGT TROPHY OPEN & AGE CATEGORY RAPID CHESS TOURNAMENT 2027 – 3 JAN",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Ramakrishna Math, Monkey Stand, Near Mangaladevi Temple, Mangaluru.",
+      "state": "Karnataka",
+      "city": "Mangaluru",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/First%20KGT%20Trophy%20Chess%20Fee.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1885",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1885",
+          "register_url": "https://www.chessfee.com/treg.php?id=1885"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1885",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1885",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "KIRAN GAMES TEAM (R.) MARNAMIKATTE, MANGALORE",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Open & Age Category Rapid Chess Tournament"
         ]
       },
       "flags": {

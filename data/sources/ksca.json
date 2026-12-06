@@ -1,12 +1,7 @@
 {
   "source": "ksca",
-  "found": 26,
+  "found": 21,
   "listing": {
-    "ksca-7226": "5f31148a5fbd",
-    "ksca-7258": "132d2d71540b",
-    "ksca-7309": "bead95058f7f",
-    "ksca-7328": "a07ffc0427cc",
-    "ksca-7333": "bb2cfbac7393",
     "ksca-7099": "98d540e2516c",
     "ksca-5244": "6f30e7ef5dee",
     "ksca-7206": "e2f5be43a944",
@@ -94,19 +89,9 @@
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/PHF-Nagaprakash-Chess-Tournament-Edition-5_compressed.pdf",
         "register_url": null
       },
-      "ksca-7226": {
-        "sig": "5f31148a5fbd",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/DDCA_SCMA_Chess_Festival_2026_Reordered.pdf",
-        "register_url": null
-      },
       "ksca-7237": {
         "sig": "bf52a7937035",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Brochure-ChessFusion-Dec-20th.pdf_11zon.pdf",
-        "register_url": null
-      },
-      "ksca-7258": {
-        "sig": "132d2d71540b",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/DDCA_SCMA_Chess_Festival_2026_Reordered-1.pdf",
         "register_url": null
       },
       "ksca-7294": {
@@ -119,11 +104,6 @@
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/1003066513.pdf",
         "register_url": null
       },
-      "ksca-7309": {
-        "sig": "bead95058f7f",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Chadurangotsava-rapid-rating.pdf",
-        "register_url": null
-      },
       "ksca-7314": {
         "sig": "30ef51b68bd0",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Rotary_Sahakarnagar_Devin_Chess_Tournament-13th-Dec_2026_Brochure.pdf",
@@ -132,16 +112,6 @@
       "ksca-7322": {
         "sig": "71ca6f71a57c",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Zenith_Brochure.pdf",
-        "register_url": null
-      },
-      "ksca-7328": {
-        "sig": "a07ffc0427cc",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-7.11.42-AM-1.pdf",
-        "register_url": null
-      },
-      "ksca-7333": {
-        "sig": "bb2cfbac7393",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/childrenday_2026_revised-1.pdf",
         "register_url": null
       },
       "ksca-7345": {
@@ -558,7 +528,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -614,7 +584,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -672,7 +642,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -732,7 +702,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -792,7 +762,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
