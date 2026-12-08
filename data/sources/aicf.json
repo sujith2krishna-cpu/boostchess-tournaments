@@ -1,6 +1,6 @@
 {
   "source": "aicf",
-  "found": 468,
+  "found": 474,
   "listing": {},
   "events": [
     {
@@ -25920,6 +25920,354 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-01",
+      "last_seen": "2026-12-08",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-515187",
+      "codes": [
+        "515187"
+      ],
+      "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Open 1700",
+      "start": "2027-03-17",
+      "end": "2025-03-22",
+      "place_text": "Guwahati, Assam",
+      "state": "Assam",
+      "city": "Guwahati",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-515187",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": true,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": {
+        "start": "17-03-2027",
+        "end": "22-03-2025"
+      },
+      "dates_from": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-515188",
+      "codes": [
+        "515188"
+      ],
+      "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Open 2000",
+      "start": "2027-03-17",
+      "end": "2025-03-22",
+      "place_text": "Guwahati, Assam",
+      "state": "Assam",
+      "city": "Guwahati",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-515188",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": true,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": {
+        "start": "17-03-2027",
+        "end": "22-03-2025"
+      },
+      "dates_from": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-515190",
+      "codes": [
+        "515190"
+      ],
+      "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Women 1700",
+      "start": "2027-03-17",
+      "end": "2025-03-22",
+      "place_text": "Guwahati, Assam",
+      "state": "Assam",
+      "city": "Guwahati",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-515190",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": true,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": {
+        "start": "17-03-2027",
+        "end": "22-03-2025"
+      },
+      "dates_from": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-515191",
+      "codes": [
+        "515191"
+      ],
+      "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Women 2000",
+      "start": "2027-03-17",
+      "end": "2025-03-22",
+      "place_text": "Guwahati, Assam",
+      "state": "Assam",
+      "city": "Guwahati",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-515191",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": true,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": {
+        "start": "17-03-2027",
+        "end": "22-03-2025"
+      },
+      "dates_from": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-515189",
+      "codes": [
+        "515189"
+      ],
+      "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Open 2300",
+      "start": "2027-03-17",
+      "end": "2027-03-22",
+      "place_text": "Guwahati, Assam",
+      "state": "Assam",
+      "city": "Guwahati",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-515189",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-515192",
+      "codes": [
+        "515192"
+      ],
+      "name": "15th NATIONAL AMATEUR CHESS CHAMPIONSHIP – 2027 Women 2000",
+      "start": "2027-03-17",
+      "end": "2027-03-22",
+      "place_text": "Guwahati, Assam",
+      "state": "Assam",
+      "city": "Guwahati",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-515192",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "gone_from_source": false,
       "cancelled": false,
