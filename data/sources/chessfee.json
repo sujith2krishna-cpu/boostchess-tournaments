@@ -9,10 +9,10 @@
     "https://www.chessfee.com/tmt_details.php?id=1862": "85540f32319c",
     "https://www.chessfee.com/tmt_details.php?id=1874": "b2ddea9c7156",
     "https://www.chessfee.com/tmt_details.php?id=1883": "af28c4290999",
-    "https://www.chessfee.com/tmt_details.php?id=1884": "003594d7e841",
     "https://www.chessfee.com/tmt_details.php?id=1882": "c3941b9f59e7",
     "https://www.chessfee.com/tmt_details.php?id=1886": "bec8cc889665",
     "https://www.chessfee.com/tmt_details.php?id=1889": "2b47de14c8fc",
+    "https://www.chessfee.com/tmt_details.php?id=1884": "b848ef5f4cc6",
     "https://www.chessfee.com/tmt_details.php?id=1885": "09f66f43a76a",
     "https://www.chessfee.com/tmt_details.php?id=1876": "2d67432c8d40",
     "https://www.chessfee.com/tmt_details.php?id=1878": "11e63dc32125",
@@ -2056,62 +2056,6 @@
       "overridden": null
     },
     {
-      "id": "chessfee-1884",
-      "codes": [],
-      "name": "CHENGALPATTU - DISTRICT LEVEL CHESS TOURNAMENT - NARAYANA e-TECHNO SCHOOL – 13 DEC",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "place_text": "NARAYANA e-TECHNO SCHOOL, Opposite Bharat Petrol Pump, Ponmar, Mambakkam, Tamil Nadu – 600127",
-      "state": "Tamil Nadu",
-      "city": "Mambakkam",
-      "country": "IN",
-      "brochure_url": "https://www.chessfee.com/admin/Brochure/13%20DEC-%20CHENGALPATTU%20DISTRICT%20LEVEL%20TOURNAMENT.pdf",
-      "source": "chessfee",
-      "source_url": "https://www.chessfee.com/tmt_details.php?id=1884",
-      "sources": [
-        {
-          "source": "chessfee",
-          "source_url": "https://www.chessfee.com/tmt_details.php?id=1884",
-          "register_url": "https://www.chessfee.com/treg.php?id=1884"
-        }
-      ],
-      "listed_by": "chessfee",
-      "verified": false,
-      "group_id": "chessfee-1884",
-      "merged_into": null,
-      "also_listed_on": [],
-      "register_url": "https://www.chessfee.com/treg.php?id=1884",
-      "results_url": null,
-      "registration_deadline": null,
-      "organiser": "Challengers Chess Academy",
-      "tags": {
-        "formats": [],
-        "fide_rated": null,
-        "fide_how": null,
-        "age": [],
-        "open": null,
-        "girls": null,
-        "categories": [
-          "DISTRICT LEVEL - CHENGALPATTU Players Only"
-        ]
-      },
-      "flags": {
-        "dates_suspect": false,
-        "code_expanded": false,
-        "code_unclear": false,
-        "possible_duplicate_of": null
-      },
-      "raw_dates": null,
-      "dates_from": null,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-10",
-      "gone_from_source": false,
-      "cancelled": false,
-      "hidden": false,
-      "note": null,
-      "overridden": null
-    },
-    {
       "id": "chessfee-1882",
       "codes": [],
       "name": "4 CUBE CHESS ACADEMY - KANCHIPURAM DISTRICT LEVEL CHILDREN’S CHESS TOURNAMENT – 27 DEC",
@@ -2274,6 +2218,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1884",
+      "codes": [],
+      "name": "CHENGALPATTU - DISTRICT LEVEL CHESS TOURNAMENT - NARAYANA e-TECHNO SCHOOL – 3 JAN",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "NARAYANA e-TECHNO SCHOOL, Opposite Bharat Petrol Pump, Ponmar, Mambakkam, Tamil Nadu – 600127",
+      "state": "Tamil Nadu",
+      "city": "Mambakkam",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/13%20DEC-%20CHENGALPATTU%20DISTRICT%20LEVEL%20TOURNAMENT.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1884",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1884",
+          "register_url": "https://www.chessfee.com/treg.php?id=1884"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1884",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1884",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Challengers Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT LEVEL - CHENGALPATTU Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-06",
       "last_seen": "2026-12-10",
       "gone_from_source": false,
       "cancelled": false,
