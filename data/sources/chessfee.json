@@ -1,17 +1,18 @@
 {
   "source": "chessfee",
-  "found": 18,
+  "found": 19,
   "listing": {
-    "https://www.chessfee.com/tmt_details.php?id=1883": "38b9697f59e6",
-    "https://www.chessfee.com/tmt_details.php?id=1882": "c3941b9f59e7",
-    "https://www.chessfee.com/tmt_details.php?id=1886": "bec8cc889665",
-    "https://www.chessfee.com/tmt_details.php?id=1889": "2b47de14c8fc",
-    "https://www.chessfee.com/tmt_details.php?id=1896": "290e5ecbb198",
+    "https://www.chessfee.com/tmt_details.php?id=1883": "28fe832fd813",
+    "https://www.chessfee.com/tmt_details.php?id=1882": "0afdec439ff9",
+    "https://www.chessfee.com/tmt_details.php?id=1886": "2b64c6e8dbe0",
+    "https://www.chessfee.com/tmt_details.php?id=1889": "de0edf93ebc8",
+    "https://www.chessfee.com/tmt_details.php?id=1896": "9594e2c2a7f7",
+    "https://www.chessfee.com/tmt_details.php?id=1897": "64bff4a9e4f9",
     "https://www.chessfee.com/tmt_details.php?id=1884": "ba8bbfba411e",
-    "https://www.chessfee.com/tmt_details.php?id=1885": "029fe025db05",
+    "https://www.chessfee.com/tmt_details.php?id=1885": "09f66f43a76a",
     "https://www.chessfee.com/tmt_details.php?id=1892": "9bf36224a800",
     "https://www.chessfee.com/tmt_details.php?id=1876": "2d67432c8d40",
-    "https://www.chessfee.com/tmt_details.php?id=1878": "11e63dc32125",
+    "https://www.chessfee.com/tmt_details.php?id=1878": "1fbf445cd932",
     "https://www.chessfee.com/tmt_details.php?id=1891": "0806b2b41d2b",
     "https://www.chessfee.com/tmt_details.php?id=1893": "59b2788769bc",
     "https://www.chessfee.com/tmt_details.php?id=1895": "489abbafd804",
@@ -2010,7 +2011,7 @@
       "state": "Tamil Nadu",
       "city": "Pallikaranai",
       "country": "IN",
-      "brochure_url": "https://www.chessfee.com/admin/Brochure/13%20DEC-%20TN%20STATE%20LVL%20TMT-%20VELAMMAL-HAYAGRIVAR.pdf",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/20%20DEC%20-%20TN%20STATE%20TMT%20-%20VELAMMAL_HAYAGRIVAR%20DATE%20CHANGED.pdf",
       "source": "chessfee",
       "source_url": "https://www.chessfee.com/tmt_details.php?id=1883",
       "sources": [
@@ -2264,6 +2265,62 @@
         "girls": null,
         "categories": [
           "DISTRICT LEVEL - CHENGALPATTU Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1897",
+      "codes": [],
+      "name": "Capa Chess Academy - 10th Tamil Nadu State Level Children Chess Tournament 2027 – 1 JAN",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600 003",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/1%20JAN-Capa_Chess_TN%20STATE%20LVL%20Tournament_2027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1897",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1897",
+          "register_url": "https://www.chessfee.com/treg.php?id=1897"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1897",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1897",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Capa Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
         ]
       },
       "flags": {

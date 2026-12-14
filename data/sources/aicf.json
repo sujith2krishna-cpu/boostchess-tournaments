@@ -1,6 +1,6 @@
 {
   "source": "aicf",
-  "found": 477,
+  "found": 478,
   "listing": {},
   "events": [
     {
@@ -24271,6 +24271,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-24",
+      "last_seen": "2026-12-14",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "aicf-512595",
+      "codes": [
+        "512595"
+      ],
+      "name": "4th G H Raisoni Memorial Amravati International FIDE Rapid Rating Chess Tournament",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "place_text": "Maharashtra",
+      "state": "Maharashtra",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://aicf.in/wp-content/uploads/2026/12/4th-G-H-Raisoni-Memorial-Amravati-International-FIDE-Rapid-Rating-Chess-Tournament-2026-2.pdf",
+      "source": "aicf",
+      "source_url": "https://aicf.in/all-events/",
+      "sources": [
+        {
+          "source": "aicf",
+          "source_url": "https://aicf.in/all-events/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "aicf",
+      "verified": true,
+      "group_id": "aicf-512595",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "gone_from_source": false,
       "cancelled": false,
