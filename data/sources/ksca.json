@@ -1,6 +1,6 @@
 {
   "source": "ksca",
-  "found": 17,
+  "found": 20,
   "listing": {
     "ksca-7163": "5da52b4c23c3",
     "ksca-7345": "f6763adebb14",
@@ -16,8 +16,11 @@
     "ksca-7436": "5ee121b6b3d4",
     "ksca-6884": "6bddecb99a84",
     "ksca-7137": "fcae5c575f54",
+    "ksca-7449": "fbaa24440075",
+    "ksca-7456": "d2e58dcc232e",
     "ksca-7322": "71ca6f71a57c",
     "ksca-6973": "d9892ab0b8ba",
+    "ksca-7442": "fd82f2762b2f",
     "ksca-7144": "56529c13d6e1",
     "event_pages": {
       "ksca-6769": {
@@ -103,6 +106,21 @@
       "ksca-7436": {
         "sig": "5ee121b6b3d4",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/2nd-U-15-TRI-MEMORIAL-CHESS-TOURNAMENT.pdf",
+        "register_url": null
+      },
+      "ksca-7442": {
+        "sig": "fd82f2762b2f",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Hubli_Chess_Academy_Silver_Jubilee_Cup_Brochure.pdf",
+        "register_url": null
+      },
+      "ksca-7449": {
+        "sig": "fbaa24440075",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/K-L-E-Tech-Republic-Day-Cup-24-January-2027-Final.pdf",
+        "register_url": null
+      },
+      "ksca-7456": {
+        "sig": "d2e58dcc232e",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/K-L-E-Tech-Republic-Day-Cup-24-January-2027-Final.pdf",
         "register_url": null
       }
     }
@@ -1891,6 +1909,122 @@
       "overridden": null
     },
     {
+      "id": "ksca-7449",
+      "codes": [],
+      "name": "KLETECH Republic Day Cup 2027 – All India Open and Age Category Below 1600 Elo Blitz Chess Tournament",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "HUB KLE Technological University, BVB College Campus, Vidyanagar, Hubballi, Karnataka, India",
+      "state": "Karnataka",
+      "city": "Hubballi",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/K-L-E-Tech-Republic-Day-Cup-24-January-2027-Final.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/kletech-republic-day-cup-2027-all-india-open-and-age-category-below-1600-elo-blitz-chess-tournament-and-all-india-open-and-age-category-rapid-chess-tournament-2027/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/kletech-republic-day-cup-2027-all-india-open-and-age-category-below-1600-elo-blitz-chess-tournament-and-all-india-open-and-age-category-rapid-chess-tournament-2027/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7449",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "blitz"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Monthly Tournaments"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "ksca-7456",
+      "codes": [],
+      "name": "KLETECH Republic Day Cup 2027 – All India Open and Age Category Rapid Chess Tournament",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "HUB KLE Technological University, BVB College Campus, Vidyanagar, Hubballi, Karnataka, India",
+      "state": "Karnataka",
+      "city": "Hubballi",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/K-L-E-Tech-Republic-Day-Cup-24-January-2027-Final.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/kletech-republic-day-cup-2027-all-india-open-and-age-category-rapid-chess-tournament/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/kletech-republic-day-cup-2027-all-india-open-and-age-category-rapid-chess-tournament/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7456",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Monthly Tournaments"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "ksca-7322",
       "codes": [],
       "name": "Sushruta Reddy – Zenith FIDE Rapid Rating Chess Tournament 2027",
@@ -1997,6 +2131,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
+      "last_seen": "2026-12-17",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "ksca-7442",
+      "codes": [],
+      "name": "Hubli Chess Academy Silver Jubilee Cup – Open Rapid Chess Tournament 2027",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "place_text": "Samudaya Bhavan, Lingaraj Nagar, Hubli, Karnataka, India",
+      "state": "Karnataka",
+      "city": "Hubli",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Hubli_Chess_Academy_Silver_Jubilee_Cup_Brochure.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/hubli-chess-academy-silver-jubilee-cup-open-rapid-chess-tournament-2027/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/hubli-chess-academy-silver-jubilee-cup-open-rapid-chess-tournament-2027/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7442",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Monthly Tournaments"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "gone_from_source": false,
       "cancelled": false,
