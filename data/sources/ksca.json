@@ -2,8 +2,6 @@
   "source": "ksca",
   "found": 21,
   "listing": {
-    "ksca-7163": "5da52b4c23c3",
-    "ksca-7345": "f6763adebb14",
     "ksca-7199": "173cc58de23a",
     "ksca-7237": "bf52a7937035",
     "ksca-7302": "29dc925d2701",
@@ -15,7 +13,9 @@
     "ksca-7418": "17d7d5faa8df",
     "ksca-7426": "1bdb59100042",
     "ksca-7436": "5ee121b6b3d4",
+    "ksca-7467": "879bba9cbd55",
     "ksca-6884": "6bddecb99a84",
+    "ksca-7470": "c88c5b077fe4",
     "ksca-7137": "fcae5c575f54",
     "ksca-7449": "fbaa24440075",
     "ksca-7456": "d2e58dcc232e",
@@ -64,11 +64,6 @@
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/1st-Chessbinder.com-Open-FIDE-Rated-Rapid-Tournament-13th-Feb-2027.pdf",
         "register_url": null
       },
-      "ksca-7163": {
-        "sig": "5da52b4c23c3",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/7th-BKCC-Open-Age-Category-Rapid-Tournament-19th-December-2026-7-1.pdf",
-        "register_url": null
-      },
       "ksca-7199": {
         "sig": "173cc58de23a",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Sushruta-Reddy-Ascend.pdf",
@@ -87,11 +82,6 @@
       "ksca-7322": {
         "sig": "71ca6f71a57c",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Zenith_Brochure.pdf",
-        "register_url": null
-      },
-      "ksca-7345": {
-        "sig": "f6763adebb14",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Revised-7th-BKCC-Open-Age-Category-Rapid-Tournament-19th-December-2026-2.pdf-2.pdf",
         "register_url": null
       },
       "ksca-7418": {
@@ -127,6 +117,16 @@
       "ksca-7461": {
         "sig": "fcd868116bce",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/district-selection-u07-u09-17-2027.pdf",
+        "register_url": null
+      },
+      "ksca-7467": {
+        "sig": "879bba9cbd55",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Sajjan_Academy_Open_2027_QR_Digital_Brochure.pdf",
+        "register_url": null
+      },
+      "ksca-7470": {
+        "sig": "c88c5b077fe4",
+        "brochure_url": null,
         "register_url": null
       }
     }
@@ -1160,7 +1160,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-19",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -1218,7 +1218,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-19",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -1861,6 +1861,64 @@
       "overridden": null
     },
     {
+      "id": "ksca-7467",
+      "codes": [],
+      "name": "Sajjan Academy Open FIDE Chess Tournament 2027 (FIDE-Rated Rapid Chess Tournament)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "place_text": "Nexus Koramangala, Nexus Mall, Koramangala, Bengaluru, Karnataka, India",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Sajjan_Academy_Open_2027_QR_Digital_Brochure.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/sajjan-academy-open-fide-chess-tournament-2027-fide-rated-rapid-chess-tournament/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/sajjan-academy-open-fide-chess-tournament-2027-fide-rated-rapid-chess-tournament/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7467",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "FIDE Rating Events"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "ksca-6884",
       "codes": [],
       "name": "DIGISIGNS International FIDE Rated Open Chess Tournament 2027",
@@ -1909,6 +1967,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
+      "last_seen": "2026-12-19",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "ksca-7470",
+      "codes": [],
+      "name": "NTDCA – SANKRATHI FEST UNDER 16 CHESS 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "place_text": "MG Stadium, Tumkur, Karnataka, India",
+      "state": "Karnataka",
+      "city": "Tumkur",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/ntdca-sankrathi-fest-under-16-chess-2027/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/ntdca-sankrathi-fest-under-16-chess-2027/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7470",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U16"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "Monthly Tournaments"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "gone_from_source": false,
       "cancelled": false,
