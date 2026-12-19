@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:25:23+05:30",
+  "generated_at": "2026-12-19T10:34:20+05:30",
   "today": "2026-12-19",
   "windows": {
     "next_30_days": {
@@ -30,10 +30,10 @@
       "no_state_pct": 17.2,
       "suspect_dates": 1,
       "suspect_dates_pct": 0.3,
-      "no_register_link": 209,
-      "no_register_link_pct": 72.1,
-      "no_brochure": 163,
-      "no_brochure_pct": 56.2
+      "no_register_link": 208,
+      "no_register_link_pct": 71.7,
+      "no_brochure": 162,
+      "no_brochure_pct": 55.9
     },
     "upcoming": {
       "events": 408,
@@ -47,10 +47,10 @@
       "no_state_pct": 13.7,
       "suspect_dates": 5,
       "suspect_dates_pct": 1.2,
-      "no_register_link": 313,
-      "no_register_link_pct": 76.7,
-      "no_brochure": 242,
-      "no_brochure_pct": 59.3
+      "no_register_link": 312,
+      "no_register_link_pct": 76.5,
+      "no_brochure": 241,
+      "no_brochure_pct": 59.1
     }
   },
   "sources": {
@@ -175,10 +175,10 @@
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
-        "no_register_link": 8,
-        "no_register_link_pct": 88.9,
-        "no_brochure": 6,
-        "no_brochure_pct": 66.7
+        "no_register_link": 7,
+        "no_register_link_pct": 77.8,
+        "no_brochure": 5,
+        "no_brochure_pct": 55.6
       },
       "upcoming": {
         "events": 48,
@@ -192,10 +192,10 @@
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
-        "no_register_link": 46,
-        "no_register_link_pct": 95.8,
-        "no_brochure": 44,
-        "no_brochure_pct": 91.7
+        "no_register_link": 45,
+        "no_register_link_pct": 93.8,
+        "no_brochure": 43,
+        "no_brochure_pct": 89.6
       }
     },
     "ksca": {
