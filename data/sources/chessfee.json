@@ -1,6 +1,6 @@
 {
   "source": "chessfee",
-  "found": 26,
+  "found": 27,
   "listing": {
     "https://www.chessfee.com/tmt_details.php?id=1882": "c3941b9f59e7",
     "https://www.chessfee.com/tmt_details.php?id=1886": "bec8cc889665",
@@ -27,6 +27,7 @@
     "https://www.chessfee.com/tmt_details.php?id=1872": "1dcb0a7a3695",
     "https://www.chessfee.com/tmt_details.php?id=1899": "b98501090de4",
     "https://www.chessfee.com/tmt_details.php?id=1905": "e771d5846700",
+    "https://www.chessfee.com/tmt_details.php?id=1906": "846ce09fae26",
     "https://www.chessfee.com/tmt_details.php?id=1890": "e70906cc0d24"
   },
   "events": [
@@ -3516,6 +3517,64 @@
         "girls": null,
         "categories": [
           "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1906",
+      "codes": [],
+      "name": "A.Y.S. TROPHY - Open and Age Category Rapid Chess Tournament 2027 – 7 FEB",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "place_text": "TULU BHAVANA, Ashokanagar Post, Urva Store, Mangaluru.",
+      "state": "Karnataka",
+      "city": "Mangaluru",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/2nd%20AYS%20Trophy%20Feb%2007%202027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1906",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1906",
+          "register_url": "https://www.chessfee.com/treg.php?id=1906"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1906",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1906",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "ASHOKANAGARA YUVAKA SANGHA",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Open & Age Category Rapid Chess Tournament @ Mangaluru"
         ]
       },
       "flags": {

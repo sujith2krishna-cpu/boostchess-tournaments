@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:23:52+05:30",
+  "generated_at": "2026-12-20T17:35:40+05:30",
   "today": "2026-12-20",
   "windows": {
     "next_30_days": {
@@ -36,21 +36,21 @@
       "no_brochure_pct": 59.3
     },
     "upcoming": {
-      "events": 403,
+      "events": 404,
       "fully_known": 65,
       "fully_known_pct": 16.1,
       "unknown_format": 124,
-      "unknown_format_pct": 30.8,
-      "unknown_fide": 273,
-      "unknown_fide_pct": 67.7,
+      "unknown_format_pct": 30.7,
+      "unknown_fide": 274,
+      "unknown_fide_pct": 67.8,
       "no_state": 54,
       "no_state_pct": 13.4,
       "suspect_dates": 5,
       "suspect_dates_pct": 1.2,
       "no_register_link": 312,
-      "no_register_link_pct": 77.4,
+      "no_register_link_pct": 77.2,
       "no_brochure": 247,
-      "no_brochure_pct": 61.3
+      "no_brochure_pct": 61.1
     }
   },
   "sources": {
@@ -361,13 +361,13 @@
         "no_brochure_pct": 0.0
       },
       "upcoming": {
-        "events": 18,
+        "events": 19,
         "fully_known": 1,
-        "fully_known_pct": 5.6,
+        "fully_known_pct": 5.3,
         "unknown_format": 15,
-        "unknown_format_pct": 83.3,
-        "unknown_fide": 17,
-        "unknown_fide_pct": 94.4,
+        "unknown_format_pct": 78.9,
+        "unknown_fide": 18,
+        "unknown_fide_pct": 94.7,
         "no_state": 0,
         "no_state_pct": 0.0,
         "suspect_dates": 0,
@@ -459,7 +459,7 @@
   },
   "states": {
     "window": "upcoming",
-    "events": 403,
+    "events": 404,
     "by_state": {
       "Andaman and Nicobar Islands": 0,
       "Andhra Pradesh": 7,
@@ -476,7 +476,7 @@
       "Himachal Pradesh": 0,
       "Jammu and Kashmir": 0,
       "Jharkhand": 1,
-      "Karnataka": 35,
+      "Karnataka": 36,
       "Kerala": 19,
       "Ladakh": 0,
       "Lakshadweep": 0,
