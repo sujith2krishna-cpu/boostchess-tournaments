@@ -1,10 +1,7 @@
 {
   "source": "ksca",
-  "found": 21,
+  "found": 18,
   "listing": {
-    "ksca-7199": "173cc58de23a",
-    "ksca-7237": "bf52a7937035",
-    "ksca-7302": "29dc925d2701",
     "ksca-6769": "d3621fcb89f6",
     "ksca-6995": "78ea68c50beb",
     "ksca-6773": "440a4892301b",
@@ -62,21 +59,6 @@
       "ksca-7144": {
         "sig": "56529c13d6e1",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/1st-Chessbinder.com-Open-FIDE-Rated-Rapid-Tournament-13th-Feb-2027.pdf",
-        "register_url": null
-      },
-      "ksca-7199": {
-        "sig": "173cc58de23a",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Sushruta-Reddy-Ascend.pdf",
-        "register_url": null
-      },
-      "ksca-7237": {
-        "sig": "bf52a7937035",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Brochure-ChessFusion-Dec-20th.pdf_11zon.pdf",
-        "register_url": null
-      },
-      "ksca-7302": {
-        "sig": "29dc925d2701",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/1003066513.pdf",
         "register_url": null
       },
       "ksca-7322": {
@@ -1274,7 +1256,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-20",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -1332,7 +1314,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-20",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -1390,7 +1372,7 @@
       "dates_from": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-20",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
