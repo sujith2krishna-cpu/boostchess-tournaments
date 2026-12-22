@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-22T04:06:24+05:30",
+  "generated_at": "2026-12-22T22:12:39+05:30",
   "events": [
     {
       "id": "aicf-461056",
@@ -92007,7 +92007,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -107814,7 +107814,7 @@
       "dates_from": null,
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -107999,7 +107999,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108057,7 +108057,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108115,7 +108115,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108175,7 +108175,7 @@
       "dates_from": null,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108231,7 +108231,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108287,7 +108287,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108343,7 +108343,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108399,7 +108399,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108455,7 +108455,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108511,7 +108511,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108567,7 +108567,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108625,7 +108625,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108681,7 +108681,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108739,7 +108739,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108795,7 +108795,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108851,7 +108851,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108907,7 +108907,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -108963,7 +108963,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109019,7 +109019,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109075,7 +109075,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109129,7 +109129,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109185,7 +109185,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109239,7 +109239,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109293,7 +109293,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -109759,8 +109759,8 @@
       "name": "NPSC Under-15 Boys Chess Finals (2026-27)",
       "start": "2026-12-22",
       "end": "2026-12-22",
-      "place_text": null,
-      "state": null,
+      "place_text": "Ridge Valley School, DLF Phase IV, Gurugram",
+      "state": "Haryana",
       "city": null,
       "country": "IN",
       "brochure_url": null,
@@ -109781,9 +109781,11 @@
       "register_url": null,
       "results_url": "https://chess-results.com/tnr1571531.aspx?lan=1",
       "registration_deadline": null,
-      "organiser": null,
+      "organiser": "Ridge Valley School",
       "tags": {
-        "formats": [],
+        "formats": [
+          "rapid"
+        ],
         "fide_rated": null,
         "fide_how": null,
         "age": [
@@ -109802,8 +109804,66 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571554",
+      "codes": [],
+      "name": "NPSC Under-15 Girls Chess Finals (2026-27)",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "place_text": "Ridge Valley School, DLF Phase IV, Gurugram",
+      "state": "Haryana",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571554.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571554.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571554",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571554.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Ridge Valley School",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -110034,6 +110094,174 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1572027",
+      "codes": [],
+      "name": "Godavari Foundation Medicos Rapid Chess Individual Chess Tournamant",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "place_text": "Dr Ulhas Patil Medical College Jalgaon",
+      "state": "Maharashtra",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572027.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572027.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572027",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572027.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Dr Ulhas Patil College Jalgaon",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572064",
+      "codes": [],
+      "name": "Rhapsody Chess",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "place_text": "Atal Bihari Bajpai Scintific Convention Center",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572064.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572064.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572064",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572064.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572216",
+      "codes": [],
+      "name": "NFRSA INTRA CLASS CHESS TOURNAMENT",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572216.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572216.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572216",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572216.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "NFRSA",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "aicf-485006",
       "codes": [
         "485006"
@@ -110109,7 +110337,7 @@
       "codes": [
         "485006"
       ],
-      "name": "Last Day Left - Winter Cup Below 1700 Classical Lakecity Fide Rating Tmt Prize-16 Lac,First Prize:Rs.1,11,000,**After NATIONAL SCHOOL**",
+      "name": "Winter Cup Below 1700 Classical Lakecity Fide Rating Tmt",
       "start": "2026-12-22",
       "end": "2026-12-24",
       "place_text": "Orbit Resort, New Bhopalpura,RK Circle,Near Miraj Malhar, Complex, Udaipur,Raj.",
@@ -110481,7 +110709,7 @@
       "codes": [
         "482568"
       ],
-      "name": "Athens of the East 6th International GM Open Chess tournament (Category-B 2100) Bus@8AM in front of Vetri theatre,Maatuthavani&James& Co,Near by Railway Station",
+      "name": "Athens of the East 6th International GM Open Chess tournament (Category-B 2100) 4th Round @ 09:30 AM",
       "start": "2026-12-22",
       "end": "2026-12-25",
       "place_text": "VALLABA VIDYALAYA CBSE SCHOOL.Alagar Kovill Main ad, Arumbanur Madural-625104",
@@ -110727,8 +110955,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -110841,8 +111069,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -110884,6 +111112,122 @@
         "fide_rated": null,
         "fide_how": null,
         "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572182",
+      "codes": [],
+      "name": "Narayana School Andul (Under 12) Inter-School Chess Championship 2026",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "place_text": "Main Road, Mourigram, nearby Narayana Health Care, Podara, Chulabhati, Howrah-9",
+      "state": "West Bengal",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572182.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572182.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572182",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572182.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Narayana School, Andul",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U12"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572185",
+      "codes": [],
+      "name": "Narayana School Andul (Under 15) Inter-School Chess Championship 2026",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "place_text": "Main Road, Mourigram, nearby Narayana Health Care, Podara, Chulabhati, Howrah-9",
+      "state": "West Bengal",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572185.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572185.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572185",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572185.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Narayana School, Andul",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
         "open": null,
         "girls": null,
         "categories": []
@@ -111155,7 +111499,7 @@
       "dates_from": null,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -111213,7 +111557,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -111270,6 +111614,120 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-20",
       "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571705",
+      "codes": [],
+      "name": "SURESH CHESS ACADEMY CHRISTMAS CHESS TOURNAMENT 2026 U15 BOYS AND GIRLS",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "place_text": "RAJAHMUNDRY",
+      "state": "Andhra Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571705.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571705.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571705",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571705.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "VARADA RANGANAYAKAMMA",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572293",
+      "codes": [],
+      "name": "Creative Chess Club Sivagangai DISTRICT LEVEL CHESS TOURNAMENT",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "place_text": "Vidya Giri Higher Secondary School, Karaikudi",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572293.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572293.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572293",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572293.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Creative Chess Association",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -111469,7 +111927,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -111789,6 +112247,178 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1552428",
+      "codes": [],
+      "name": "YAAD-E-KHALIL 1st All India Open Rapid Chess Tournament (UNDER - 15) Nagina 25/12/2026 Mohammad Shuaib , Anuj Kumar",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "place_text": "Nagina (BIJNOR)",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1552428.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1552428.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1552428",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1552428.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1552439",
+      "codes": [],
+      "name": "YAAD-E-KHALIL 1st All India Open Rapid Chess Tournament (UNDER - 11) Nagina 25/12/2026 Mohammad Shuaib ,Anuj Kumar PRIZE - 1,00,000",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "place_text": "Nagina (BIJNOR)",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1552439.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1552439.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1552439",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1552439.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U11"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1552443",
+      "codes": [],
+      "name": "YAAD-E-kHALIL 1st All India Open Rapid Chess Tournament (OPEN) Nagina (BIJNOR) 25/12/26 Mohammad Shuaib , SNA Anuj Kumar , PRIZE-1,00,000",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "place_text": "Nagina (BIJNOR)",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1552443.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1552443.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1552443",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1552443.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1556912",
       "codes": [],
       "name": "6th AKD TMT : 25th December : All Bengal Student’s Age Group Chess Tournament 2026",
@@ -111838,7 +112468,7 @@
       "dates_from": null,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112126,7 +112756,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112182,7 +112812,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112238,7 +112868,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112403,8 +113033,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112460,7 +113090,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112687,8 +113317,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112743,8 +113373,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112921,6 +113551,120 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1572274",
+      "codes": [],
+      "name": "1ST SUSHILA SRIVASTAVA MEMORIAL RAPID CHESS TMT-2026 (UNDER 11)",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "place_text": "PN NATIONAL PUBLIC SCHOOL. GORAKHPUR",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572274.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572274.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572274",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572274.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "BRAIN CHESS ACADEMY (GDCA)",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U11"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572275",
+      "codes": [],
+      "name": "1ST SUSHILA SRIVASTAVA MEMORIAL RAPID CHESS TMT-2026 (OPEN)",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "place_text": "PN NATIONAL PUBLIC SCHOOL. GORAKHPUR",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572275.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572275.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572275",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572275.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "BRAIN CHESS ACADEMY (GDCA)",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "tnsca-RBR-07-MDU-26-27",
       "codes": [
         "RBR-07/MDU/26-27"
@@ -113028,7 +113772,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -113083,6 +113827,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572244",
+      "codes": [],
+      "name": "MIND GYM WINTER CHESS TOURNAMENT (BEGINNER) 2026",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "place_text": "RAIPUR",
+      "state": "Chhattisgarh",
+      "city": "RAIPUR",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572244.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572244.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572244",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572244.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "MIND GYM CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -113194,7 +113994,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -113307,6 +114107,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572081",
+      "codes": [],
+      "name": "MIND GYM WINTER CHESS TOURNAMENT (INTERMEDIATE) 2026",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "place_text": "RAIPUR",
+      "state": "Chhattisgarh",
+      "city": "RAIPUR",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572081.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572081.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572081",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572081.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "MIND GYM CHESS ACADEMY RAIPUR",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -113636,8 +114492,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -113695,6 +114551,62 @@
       "dates_from": null,
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-22",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1913",
+      "codes": [],
+      "name": "CHENGALPATTU - VELS GLOBAL - DISTRICT LEVEL CHESS TOURNAMENT 2026 – 26 DEC",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "place_text": "VELS GLOBAL SCHOOL, MEDAVAKKAM MAIN ROAD, KEELKATTALAI, CHENNAI",
+      "state": "Tamil Nadu",
+      "city": "CHENNAI",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/26th%20DEC-CHENGALPATTU%20DT%20TMT.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1913",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1913",
+          "register_url": "https://www.chessfee.com/treg.php?id=1913"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1913",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1913",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. SATHYAN",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT LEVEL - CHENGALPATTU Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -113751,7 +114663,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -113809,7 +114721,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -113867,7 +114779,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -113980,7 +114892,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -114037,6 +114949,62 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1563859",
+      "codes": [],
+      "name": "6th Mehta Combined Boys Chess Tournament 2026 ( only Mehta Students)",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1563859.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1563859.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1563859",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1563859.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Promod's Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -114147,6 +115115,62 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
       "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571695",
+      "codes": [],
+      "name": "Velocity 44th tournament 26/12/2026 Saturday",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "place_text": "https://maps.app.goo.gl/huiu6dNqQjtrC1q76",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571695.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571695.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571695",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571695.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -114462,7 +115486,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -114746,7 +115770,7 @@
       "dates_from": null,
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -115379,6 +116403,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1914",
+      "codes": [],
+      "name": "CHENGALPATTU - VELS GLOBAL - DISTRICT LEVEL CHESS TOURNAMENT 2026 – 27 DEC",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "VELS GLOBAL SCHOOL, MEDAVAKKAM MAIN ROAD, KEELKATTALAI, CHENNAI",
+      "state": "Tamil Nadu",
+      "city": "CHENNAI",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/27th%20DEC-CHENGALPATTU%20DT%20TMT.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1914",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1914",
+          "register_url": "https://www.chessfee.com/treg.php?id=1914"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1914",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1914",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. SATHYAN",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT LEVEL - CHENGALPATTU Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1518777",
       "codes": [
         "484587"
@@ -115551,6 +116631,122 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-14",
+      "last_seen": "2026-12-22",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1555685",
+      "codes": [],
+      "name": "4th Dolphin Under-10 27th TMT December (Exclusive Gift For Every Participants!)",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1555685&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1555685.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1555685.aspx?lan=1",
+          "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSct6FyRs0t_SIOygZ0Ofm0oWQIp76pgJ7_J8e1WlVd7a9KhTA/viewform"
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1555685",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSct6FyRs0t_SIOygZ0Ofm0oWQIp76pgJ7_J8e1WlVd7a9KhTA/viewform",
+      "results_url": "https://chess-results.com/tnr1555685.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Dolphin Chess",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U10"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1555686",
+      "codes": [],
+      "name": "4th Dolphin Under-15 27th TMT December (Exclusive Gift For Every Participants!)",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1555686&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1555686.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1555686.aspx?lan=1",
+          "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSct6FyRs0t_SIOygZ0Ofm0oWQIp76pgJ7_J8e1WlVd7a9KhTA/viewform"
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1555686",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSct6FyRs0t_SIOygZ0Ofm0oWQIp76pgJ7_J8e1WlVd7a9KhTA/viewform",
+      "results_url": "https://chess-results.com/tnr1555686.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Dolphin Chess",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -116068,7 +117264,7 @@
       "dates_from": null,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -116124,7 +117320,7 @@
       "dates_from": null,
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -116749,8 +117945,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -116925,6 +118121,64 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1569995",
+      "codes": [],
+      "name": "CHILDREN'S CHESS TOURNAMENTD 2026 UNDER 14 Organised by BALLARI CHESS ACADEMY & BUCHPAN & ACADEMIC HEIGHTS",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "Airport Road, Near Shanthi Nagar, Ballari",
+      "state": "Karnataka",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1569995&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1569995.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1569995.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1569995",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1569995.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "BALLARI CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U14"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1571275",
       "codes": [],
       "name": "Tripura State Selection Blitz Chess Championship 2026",
@@ -117031,6 +118285,638 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572119",
+      "codes": [],
+      "name": "LATE RAM CHANDRA VAISHYA MEMORIAL DISTRICT CHESS TOURNAMENT, 27th Dec. 202026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1572119&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572119.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572119.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572119",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572119.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Mr Sanjay Singh, Mr Dinesh Sinha , Mr Shiv Kumar Vaishya",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572144",
+      "codes": [],
+      "name": "MP CUP 2026 @JALPAIGURI UNDER-8",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "SAINT PAUL'S SCHOOL, JALPAIGURI",
+      "state": "West Bengal",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572144.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572144.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572144",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572144.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U8"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572146",
+      "codes": [],
+      "name": "MP CUP 2026 @JALPAIGURI UNDER-14",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "SAINT PAUL'S SCHOOL, JALPAIGURI",
+      "state": "West Bengal",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572146.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572146.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572146",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572146.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U14"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572231",
+      "codes": [],
+      "name": "2nd SEMI CLASSICAL CHESS TOURNAMENT 2026",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572231.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572231.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572231",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572231.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "TANMAY SIR CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572238",
+      "codes": [],
+      "name": "2nd SEMI CLASSICAL CHESS TOURNAMENT 2026- UNDER 15",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572238.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572238.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572238",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572238.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "TANMAY SIR CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572287",
+      "codes": [],
+      "name": "3rd Kanpur Rapid Chess Championship 2026 U-5 Open",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "BSS Education Center Kakadev Kanpur",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572287.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572287.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572287",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572287.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Sharma Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U5"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572290",
+      "codes": [],
+      "name": "3rd Kanpur Rapid Chess Championship 2026 U-7 Open",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "BSS Education Center Kakadev Kanpur",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572290.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572290.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572290",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572290.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Sharma Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U7"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572291",
+      "codes": [],
+      "name": "3rd Kanpur Rapid Chess Championship 2026 U-9 Open",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "BSS Education Center Kakadev Kanpur",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572291.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572291.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572291",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572291.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Sharma Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U9"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572294",
+      "codes": [],
+      "name": "3rd Kanpur Rapid Chess Championship 2026 U-11 Open",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "BSS Education Center Kakadev Kanpur",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572294.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572294.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572294",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572294.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Sharma Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U11"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572296",
+      "codes": [],
+      "name": "3rd Kanpur Rapid Chess Championship 2026 U-13Open",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "BSS Education Center Kakadev Kanpur",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572296.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572296.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572296",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572296.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Sharma Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U13"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1572297",
+      "codes": [],
+      "name": "3rd Kanpur Rapid Chess Championship 2026 U-15 Open",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "BSS Education Center Kakadev Kanpur",
+      "state": "Uttar Pradesh",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1572297.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1572297.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1572297",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1572297.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Sharma Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -117344,8 +119230,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -117665,6 +119551,62 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1571387",
+      "codes": [],
+      "name": "भव्य राज्यस्तरीय बुद्धिबळ स्पर्धा – मल्हार चषक Category Open Total Prize Fund ₹. 35,000/- Date: 31/12/2026",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "place_text": "CHHATRAPATI SHAMBHURAJE SANSKRUTIK BHAVAN, Dhalewadi, Jejuri, Pune",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1571387&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571387.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571387.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571387",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571387.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "मल्हार चेस अकॅडमी व ढालेवाडी ग्रामपंचायत यांच्या संयुक्त विद्यमाने",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1571551",
       "codes": [],
       "name": "भव्य राज्यस्तरीय बुद्धिबळ स्पर्धा – मल्हार चषक Category U14 Total Prize Fund ₹. 35,000/- Date: 31/12/2026",
@@ -117674,7 +119616,7 @@
       "state": "Maharashtra",
       "city": "Pune",
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1571551&Uid=1",
       "source": "chessresults_ind",
       "source_url": "https://chess-results.com/tnr1571551.aspx?lan=1",
       "sources": [
@@ -117715,8 +119657,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -117891,8 +119833,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -118162,7 +120104,7 @@
       "dates_from": null,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -118218,7 +120160,7 @@
       "dates_from": null,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -118274,7 +120216,7 @@
       "dates_from": null,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -118330,7 +120272,7 @@
       "dates_from": null,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -118386,7 +120328,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -119284,7 +121226,7 @@
       "dates_from": null,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -119396,7 +121338,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -119564,7 +121506,7 @@
       "dates_from": null,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -119859,6 +121801,176 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1571988",
+      "codes": [],
+      "name": "SWAMI VIVEKANANDA JUNIOR COLLEGE, GADCHIROLI, INTERSCHOOL RAPID CHESS TOURNAMENT 2026-2027 ***STD. 5th TO 8th***",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Swami Vivekananda Junior College, Chandrapur Road, Gadchiroli.",
+      "state": "Maharashtra",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571988.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571988.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571988",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571988.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Swami Vivekananda Junior College, Gadchiroli",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571989",
+      "codes": [],
+      "name": "SWAMI VIVEKANANDA JUNIOR COLLEGE, GADCHIROLI, INTERSCHOOL RAPID CHESS TOURNAMENT 2026-2027 ***STD. 9th TO 12th***",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Swami Vivekananda Junior College, Chandrapur Road, Gadchiroli.",
+      "state": "Maharashtra",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571989.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571989.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571989",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571989.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Swami Vivekananda Junior College, Gadchiroli",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "kca-752-CAK-2026",
+      "codes": [
+        "752/CAK/2026"
+      ],
+      "name": "PR Memorial All Kerala Chess Tournament",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "PR Memorial HSS Panur, Kannur, Kerala",
+      "state": "Kerala",
+      "city": "Kannur",
+      "country": "IN",
+      "brochure_url": "https://www.keralachessassociation.com/storage/tournaments/pkxePf1qD2ccaauWREi42xCNZs5O5q6U1mnaSSxt.pdf",
+      "source": "kca",
+      "source_url": "https://www.keralachessassociation.com/events/752",
+      "sources": [
+        {
+          "source": "kca",
+          "source_url": "https://www.keralachessassociation.com/events/752",
+          "register_url": null
+        }
+      ],
+      "listed_by": "kca",
+      "verified": true,
+      "group_id": "kca-752-CAK-2026",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "KCA state rated"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "aicf-499438",
       "codes": [
         "499438"
@@ -120096,8 +122208,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -122172,8 +124284,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -124202,7 +126314,7 @@
     {
       "id": "chessresults_ind-1567614",
       "codes": [],
-      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 9,UNDER 13,UNDER 17",
+      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 13 OPEN",
       "start": "2027-01-16",
       "end": "2027-01-17",
       "place_text": "Kakade Palace Mangal karyalay,Pune",
@@ -124235,11 +126347,9 @@
         "fide_rated": null,
         "fide_how": null,
         "age": [
-          "U9",
-          "U13",
-          "U17"
+          "U13"
         ],
-        "open": null,
+        "open": true,
         "girls": null,
         "categories": []
       },
@@ -124252,6 +126362,296 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571763",
+      "codes": [],
+      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 17 GIRLS",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place_text": "Kakade Palace Mangal karyalay,Pune",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571763.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571763.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571763",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571763.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "PUNE DISTIRCT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U17"
+        ],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571765",
+      "codes": [],
+      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 17 OPEN",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place_text": "Kakade Palace Mangal karyalay,Pune",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571765.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571765.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571765",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571765.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "PUNE DISTIRCT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U17"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571767",
+      "codes": [],
+      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 13 GIRLS",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place_text": "Kakade Palace Mangal karyalay,Pune",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571767.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571767.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571767",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571767.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "PUNE DISTIRCT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U13"
+        ],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571769",
+      "codes": [],
+      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 9 GIRLS",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place_text": "Kakade Palace Mangal karyalay,Pune",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571769.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571769.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571769",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571769.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "PUNE DISTIRCT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U9"
+        ],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571770",
+      "codes": [],
+      "name": "Lokmanya Pune District Chess Championship 2027 UNDER 9 OPEN",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "place_text": "Kakade Palace Mangal karyalay,Pune",
+      "state": "Maharashtra",
+      "city": "Pune",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571770.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571770.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571770",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571770.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "PUNE DISTIRCT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U9"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -124851,7 +127251,7 @@
       "dates_from": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -125039,7 +127439,7 @@
       "dates_from": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -125270,6 +127670,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1911",
+      "codes": [],
+      "name": "CHENNAI DISTRICT SELECTION - 9,13,17,25 - CHESS CHAMPIONSHIP 2027 – 23 JAN",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600003",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/U-09,13,17,25%20-%20Chennai%20District%20Selection%202027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1911",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1911",
+          "register_url": "https://www.chessfee.com/treg.php?id=1911"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1911",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1911",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Warrior Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT CHAMPIONSHIP - CHENNAI Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -125935,6 +128391,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1909",
+      "codes": [],
+      "name": "TRICHY - 1st STATE LEVEL OPEN & CHILDREN GEAR CYCLE & TAB CHESS TOURNAMENT – 24 JAN",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "Kamala Niketan School, Kulumai Amman Temple Road, Kallangadu, Tiruchirappalli, Tamil Nadu-620017",
+      "state": "Tamil Nadu",
+      "city": "Tiruchirappalli",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/Aslam%20Chess%20Academy%20State%20Level%20Cycle%20&%20Tab%20Tournament.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1909",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1909",
+          "register_url": "https://www.chessfee.com/treg.php?id=1909"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1909",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1909",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Sabarish RK",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": "tnsca-CO-244-TRY-26-27"
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1535095",
       "codes": [
         "506782"
@@ -126042,7 +128554,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -126097,6 +128609,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1570319",
+      "codes": [],
+      "name": "KLETECH Republic Day Cup 2027 (BLITZ)– Below 1600 Open and Age Category. KSCA Event Code: KSCA/G178/2627/D, DDCA Event Code: DDCA/UBL0027/2627",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "HUB, KLE TECHNOLOGICAL UNIVERSITY, BVB CAMPUS, VIDYANAGAR, HUBLI",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1570319.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1570319.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1570319",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1570319.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "KLE TECHNOLOGICAL UNIVERSITY, HUBLI",
+      "tags": {
+        "formats": [
+          "blitz"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -126642,7 +129210,7 @@
       "dates_from": null,
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -127527,7 +130095,7 @@
       "dates_from": null,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -128485,8 +131053,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -129488,6 +132056,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1915",
+      "codes": [],
+      "name": "ZION-ALWIN GROUP OF INSTITUTIONS 5th INTERNATIONAL FIDE RATING CHESS TOURNAMENT 2026-27 – 4 FEB",
+      "start": "2027-02-04",
+      "end": "2027-02-07",
+      "place_text": "ZION INTERNATIONAL PUBLIC SCHOOL, Alapakkam, Mappedu Road, Puthur, Chennai, Tamil Nadu – 600126",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/Zion-Alwin%205th%20International%20FIDE%20Rating%20Chess%20Tournament%202027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1915",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1915",
+          "register_url": "https://www.chessfee.com/treg.php?id=1915"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1915",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1915",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mount Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "FIDE OPEN TMT - PRIZE MONEY Rs. 4,00,000/-"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "tnsca-RO-33-CGL-26-27",
       "codes": [
         "RO-33/CGL/26-27"
@@ -129600,9 +132224,65 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1910",
+      "codes": [],
+      "name": "CHENNAI DISTRICT SELECTION – 7,11,15,19 - CHESS CHAMPIONSHIP 2027 – 6 FEB",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600003",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/U-7,11,15,19_Chennai%20District%20Selection_2027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1910",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1910",
+          "register_url": "https://www.chessfee.com/treg.php?id=1910"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1910",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1910",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Brains Behind Chess Foundation",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT CHAMPIONSHIP - CHENNAI Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1567296",
       "codes": [],
-      "name": "Mini Group and Open Chess Tournament 2027 Category - Combo Dates: 6 & 7 Feb 2027 Total Prize Fund: Rs.1,72,001/-",
+      "name": "ACA Mini Group and Open Classical Chess Tournament with Rs.1,72,001/- Prize Fund; Dates: 06-07 Feb 2027; Category - Combo",
       "start": "2027-02-06",
       "end": "2027-02-07",
       "place_text": "Dadasaheb Darode Hall, Agarkar Rd, near BMCC, Shivajinagar, Pune, Mah 411004",
@@ -129770,6 +132450,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1912",
+      "codes": [],
+      "name": "CHENNAI DISTRICT SELECTION – 55,60 - CHESS CHAMPIONSHIP 2027 – 7 FEB",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600003",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/Veteran%20Chennai%20District%20Selection_2027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1912",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1912",
+          "register_url": "https://www.chessfee.com/treg.php?id=1912"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1912",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1912",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "CDCA",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT CHAMPIONSHIP - CHENNAI Players Only - Veterans"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1566793",
       "codes": [],
       "name": "HCA Silver Jubilee Cup - Open Rapid Chess Tournament (SUNDAY 7th FEB 2027) DDCA/UBL0025/2627 | KSCA/G175/2627/A",
@@ -129818,8 +132554,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -130645,8 +133381,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-21",
-      "gone_from_source": true,
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -131863,7 +134599,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -132205,7 +134941,7 @@
       "dates_from": null,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-22",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,

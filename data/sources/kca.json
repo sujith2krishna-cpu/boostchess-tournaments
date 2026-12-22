@@ -1,8 +1,9 @@
 {
   "source": "kca",
-  "found": 20,
+  "found": 21,
   "listing": {
     "kca-740-CAK-2026": "ed52126da43f",
+    "kca-752-CAK-2026": "ca45dcdcbe4b",
     "kca-741-CAK-2026": "f249508e7801",
     "kca-737-CAK-2026": "1a6ef2ca5067",
     "kca-750-CAK-2026": "9ed78f420bb6",
@@ -1003,6 +1004,64 @@
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-21",
       "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "kca-752-CAK-2026",
+      "codes": [
+        "752/CAK/2026"
+      ],
+      "name": "PR Memorial All Kerala Chess Tournament",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "PR Memorial HSS Panur, Kannur, Kerala",
+      "state": "Kerala",
+      "city": "Kannur",
+      "country": "IN",
+      "brochure_url": "https://www.keralachessassociation.com/storage/tournaments/pkxePf1qD2ccaauWREi42xCNZs5O5q6U1mnaSSxt.pdf",
+      "source": "kca",
+      "source_url": "https://www.keralachessassociation.com/events/752",
+      "sources": [
+        {
+          "source": "kca",
+          "source_url": "https://www.keralachessassociation.com/events/752",
+          "register_url": null
+        }
+      ],
+      "listed_by": "kca",
+      "verified": true,
+      "group_id": "kca-752-CAK-2026",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "KCA state rated"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,

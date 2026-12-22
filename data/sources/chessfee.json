@@ -1,18 +1,20 @@
 {
   "source": "chessfee",
-  "found": 29,
+  "found": 36,
   "listing": {
+    "https://www.chessfee.com/tmt_details.php?id=1913": "d7c50de72a27",
     "https://www.chessfee.com/tmt_details.php?id=1882": "0afdec439ff9",
     "https://www.chessfee.com/tmt_details.php?id=1886": "2b64c6e8dbe0",
     "https://www.chessfee.com/tmt_details.php?id=1889": "de0edf93ebc8",
     "https://www.chessfee.com/tmt_details.php?id=1896": "9594e2c2a7f7",
+    "https://www.chessfee.com/tmt_details.php?id=1914": "834dfa20463e",
     "https://www.chessfee.com/tmt_details.php?id=1897": "64bff4a9e4f9",
-    "https://www.chessfee.com/tmt_details.php?id=1908": "c99e506fd747",
+    "https://www.chessfee.com/tmt_details.php?id=1908": "aff95f7918e2",
     "https://www.chessfee.com/tmt_details.php?id=1884": "ba8bbfba411e",
     "https://www.chessfee.com/tmt_details.php?id=1885": "09f66f43a76a",
     "https://www.chessfee.com/tmt_details.php?id=1892": "9bf36224a800",
     "https://www.chessfee.com/tmt_details.php?id=1876": "2d67432c8d40",
-    "https://www.chessfee.com/tmt_details.php?id=1878": "1fbf445cd932",
+    "https://www.chessfee.com/tmt_details.php?id=1878": "11e63dc32125",
     "https://www.chessfee.com/tmt_details.php?id=1891": "0806b2b41d2b",
     "https://www.chessfee.com/tmt_details.php?id=1893": "59b2788769bc",
     "https://www.chessfee.com/tmt_details.php?id=1895": "489abbafd804",
@@ -20,16 +22,21 @@
     "https://www.chessfee.com/tmt_details.php?id=1902": "1af407da1fc1",
     "https://www.chessfee.com/tmt_details.php?id=1904": "57aa1ff6daa0",
     "https://www.chessfee.com/tmt_details.php?id=1903": "d6a3e0dc2bec",
-    "https://www.chessfee.com/tmt_details.php?id=1880": "8174c25833b3",
+    "https://www.chessfee.com/tmt_details.php?id=1880": "042c6ad9d957",
     "https://www.chessfee.com/tmt_details.php?id=1887": "8e2b0ee6cc38",
+    "https://www.chessfee.com/tmt_details.php?id=1911": "ef6b6c75a710",
+    "https://www.chessfee.com/tmt_details.php?id=1909": "6571ad0625ae",
     "https://www.chessfee.com/tmt_details.php?id=1898": "12ce12885f87",
     "https://www.chessfee.com/tmt_details.php?id=1900": "3c411d8dba5b",
     "https://www.chessfee.com/tmt_details.php?id=1894": "615637c588d8",
     "https://www.chessfee.com/tmt_details.php?id=1872": "1dcb0a7a3695",
-    "https://www.chessfee.com/tmt_details.php?id=1899": "4f103c8cea50",
-    "https://www.chessfee.com/tmt_details.php?id=1907": "73689dd32c18",
+    "https://www.chessfee.com/tmt_details.php?id=1899": "b98501090de4",
+    "https://www.chessfee.com/tmt_details.php?id=1907": "04caee6803f6",
+    "https://www.chessfee.com/tmt_details.php?id=1915": "e31b963c7f86",
+    "https://www.chessfee.com/tmt_details.php?id=1910": "3f3e118b6307",
     "https://www.chessfee.com/tmt_details.php?id=1905": "e771d5846700",
     "https://www.chessfee.com/tmt_details.php?id=1906": "846ce09fae26",
+    "https://www.chessfee.com/tmt_details.php?id=1912": "ee98c6b5ce8a",
     "https://www.chessfee.com/tmt_details.php?id=1890": "e70906cc0d24"
   },
   "events": [
@@ -2068,6 +2075,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1913",
+      "codes": [],
+      "name": "CHENGALPATTU - VELS GLOBAL - DISTRICT LEVEL CHESS TOURNAMENT 2026 – 26 DEC",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "place_text": "VELS GLOBAL SCHOOL, MEDAVAKKAM MAIN ROAD, KEELKATTALAI, CHENNAI",
+      "state": "Tamil Nadu",
+      "city": "CHENNAI",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/26th%20DEC-CHENGALPATTU%20DT%20TMT.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1913",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1913",
+          "register_url": "https://www.chessfee.com/treg.php?id=1913"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1913",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1913",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. SATHYAN",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT LEVEL - CHENGALPATTU Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessfee-1882",
       "codes": [],
       "name": "4 CUBE CHESS ACADEMY - KANCHIPURAM DISTRICT LEVEL CHILDREN’S CHESS TOURNAMENT – 27 DEC",
@@ -2286,6 +2349,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-14",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1914",
+      "codes": [],
+      "name": "CHENGALPATTU - VELS GLOBAL - DISTRICT LEVEL CHESS TOURNAMENT 2026 – 27 DEC",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "place_text": "VELS GLOBAL SCHOOL, MEDAVAKKAM MAIN ROAD, KEELKATTALAI, CHENNAI",
+      "state": "Tamil Nadu",
+      "city": "CHENNAI",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/27th%20DEC-CHENGALPATTU%20DT%20TMT.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1914",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1914",
+          "register_url": "https://www.chessfee.com/treg.php?id=1914"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1914",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1914",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. SATHYAN",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT LEVEL - CHENGALPATTU Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -3198,6 +3317,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1911",
+      "codes": [],
+      "name": "CHENNAI DISTRICT SELECTION - 9,13,17,25 - CHESS CHAMPIONSHIP 2027 – 23 JAN",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600003",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/U-09,13,17,25%20-%20Chennai%20District%20Selection%202027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1911",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1911",
+          "register_url": "https://www.chessfee.com/treg.php?id=1911"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1911",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1911",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Warrior Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT CHAMPIONSHIP - CHENNAI Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessfee-1887",
       "codes": [],
       "name": "SRI M.S. VENKATARAMAN MEMORIAL 11th INTERNATIONAL FIDE RATING CHESS TOURNAMENT 2027 – 23 JAN",
@@ -3246,6 +3421,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-10",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1909",
+      "codes": [],
+      "name": "TRICHY - 1st STATE LEVEL OPEN & CHILDREN GEAR CYCLE & TAB CHESS TOURNAMENT – 24 JAN",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "Kamala Niketan School, Kulumai Amman Temple Road, Kallangadu, Tiruchirappalli, Tamil Nadu-620017",
+      "state": "Tamil Nadu",
+      "city": "Tiruchirappalli",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/Aslam%20Chess%20Academy%20State%20Level%20Cycle%20&%20Tab%20Tournament.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1909",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1909",
+          "register_url": "https://www.chessfee.com/treg.php?id=1909"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1909",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1909",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Sabarish RK",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
@@ -3594,6 +3825,118 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1915",
+      "codes": [],
+      "name": "ZION-ALWIN GROUP OF INSTITUTIONS 5th INTERNATIONAL FIDE RATING CHESS TOURNAMENT 2026-27 – 4 FEB",
+      "start": "2027-02-04",
+      "end": "2027-02-07",
+      "place_text": "ZION INTERNATIONAL PUBLIC SCHOOL, Alapakkam, Mappedu Road, Puthur, Chennai, Tamil Nadu – 600126",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/Zion-Alwin%205th%20International%20FIDE%20Rating%20Chess%20Tournament%202027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1915",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1915",
+          "register_url": "https://www.chessfee.com/treg.php?id=1915"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1915",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1915",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mount Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "FIDE OPEN TMT - PRIZE MONEY Rs. 4,00,000/-"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1910",
+      "codes": [],
+      "name": "CHENNAI DISTRICT SELECTION – 7,11,15,19 - CHESS CHAMPIONSHIP 2027 – 6 FEB",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600003",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/U-7,11,15,19_Chennai%20District%20Selection_2027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1910",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1910",
+          "register_url": "https://www.chessfee.com/treg.php?id=1910"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1910",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1910",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Brains Behind Chess Foundation",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT CHAMPIONSHIP - CHENNAI Players Only"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessfee-1905",
       "codes": [],
       "name": "Rising Stars 1st TamilNadu State Level Gold Coin & Silver Coin Children & Open Chess Tournament 2027 – 7 FEB",
@@ -3700,6 +4043,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1912",
+      "codes": [],
+      "name": "CHENNAI DISTRICT SELECTION – 55,60 - CHESS CHAMPIONSHIP 2027 – 7 FEB",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "place_text": "Hall of Chess, Jawaharlal Nehru Stadium, Periamet, Chennai – 600003",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/Veteran%20Chennai%20District%20Selection_2027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1912",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1912",
+          "register_url": "https://www.chessfee.com/treg.php?id=1912"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1912",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1912",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "CDCA",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "DISTRICT CHAMPIONSHIP - CHENNAI Players Only - Veterans"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "gone_from_source": false,
       "cancelled": false,
