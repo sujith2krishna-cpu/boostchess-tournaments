@@ -1,6 +1,6 @@
 {
   "source": "chessfee",
-  "found": 38,
+  "found": 41,
   "listing": {
     "https://www.chessfee.com/tmt_details.php?id=1913": "d7c50de72a27",
     "https://www.chessfee.com/tmt_details.php?id=1882": "0afdec439ff9",
@@ -27,18 +27,21 @@
     "https://www.chessfee.com/tmt_details.php?id=1887": "8e2b0ee6cc38",
     "https://www.chessfee.com/tmt_details.php?id=1911": "ef6b6c75a710",
     "https://www.chessfee.com/tmt_details.php?id=1909": "6571ad0625ae",
+    "https://www.chessfee.com/tmt_details.php?id=1919": "3787836143f9",
     "https://www.chessfee.com/tmt_details.php?id=1898": "12ce12885f87",
     "https://www.chessfee.com/tmt_details.php?id=1900": "3c411d8dba5b",
     "https://www.chessfee.com/tmt_details.php?id=1894": "615637c588d8",
     "https://www.chessfee.com/tmt_details.php?id=1872": "1dcb0a7a3695",
-    "https://www.chessfee.com/tmt_details.php?id=1899": "b98501090de4",
+    "https://www.chessfee.com/tmt_details.php?id=1899": "4f103c8cea50",
     "https://www.chessfee.com/tmt_details.php?id=1907": "73689dd32c18",
+    "https://www.chessfee.com/tmt_details.php?id=1918": "230d8ebc4ee1",
     "https://www.chessfee.com/tmt_details.php?id=1915": "e31b963c7f86",
     "https://www.chessfee.com/tmt_details.php?id=1910": "3f3e118b6307",
     "https://www.chessfee.com/tmt_details.php?id=1905": "e771d5846700",
     "https://www.chessfee.com/tmt_details.php?id=1906": "846ce09fae26",
     "https://www.chessfee.com/tmt_details.php?id=1912": "ee98c6b5ce8a",
     "https://www.chessfee.com/tmt_details.php?id=1917": "30b5caa276d6",
+    "https://www.chessfee.com/tmt_details.php?id=1920": "488ac291a8d2",
     "https://www.chessfee.com/tmt_details.php?id=1890": "e70906cc0d24"
   },
   "events": [
@@ -3543,6 +3546,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1919",
+      "codes": [],
+      "name": "PRINCE SHRI VENKATESHWARA ARTS & SCIENCE COLLEGE TN STATE LEVEL CHILDREN CHESS TOURNAMENT – 24 JAN",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "Prince Shri Venkateshwara Arts and Science College, Gowrivakkam, Chennai – 600 073.",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/24%20JAN-%20TN%20STATE%20TMT%20-%20GM%20CHESS%20&%20PRINCE%20VENKATESHWARA.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1919",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1919",
+          "register_url": "https://www.chessfee.com/treg.php?id=1919"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1919",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1919",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. G. Masilamani",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessfee-1898",
       "codes": [],
       "name": "YAZHAN 3RD TN STATE LEVEL CHILDRENS CYCLE AND OPEN CHESS TOURNAMENT 2027 – 26 JAN",
@@ -3883,6 +3942,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1918",
+      "codes": [],
+      "name": "MADURAI - 10th TN State Level Children's Chess Tournament 2027 – 31 JAN",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "place_text": "Keren Schools, K.Puliyankulam, Checkanurani, Madurai 625 514.",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/10th%20TN%20State%20level%20Chess%20Tournament.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1918",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1918",
+          "register_url": "https://www.chessfee.com/treg.php?id=1918"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1918",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1918",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Chanakya Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessfee-1915",
       "codes": [],
       "name": "ZION-ALWIN GROUP OF INSTITUTIONS 5th INTERNATIONAL FIDE RATING CHESS TOURNAMENT 2026-27 – 4 FEB",
@@ -4213,6 +4328,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1920",
+      "codes": [],
+      "name": "CAPA 8TH INTERNATIONAL FIDE RATED RAPID CHESS TOURNAMENT 2027 – 14 FEB",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "place_text": "HALL OF CHESS, JAWAHARLAL NEHRU STADIUM, PERIAMET, CHENNAI",
+      "state": "Tamil Nadu",
+      "city": "CHENNAI",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1920",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1920",
+          "register_url": "https://www.chessfee.com/treg.php?id=1920"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1920",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1920",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Capa Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "FIDE RAPID TMT - PRIZE MONEY Rs. 4,00,000/-"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "gone_from_source": false,
       "cancelled": false,

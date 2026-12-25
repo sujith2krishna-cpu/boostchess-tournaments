@@ -1,6 +1,6 @@
 {
   "source": "tnsca",
-  "found": 142,
+  "found": 143,
   "listing": {
     "tnsca-RO-28-TPT-26-27": "f65c4175fcf9",
     "tnsca-RR-25-PDU-26-27": "0a41b009d1b1",
@@ -84,6 +84,7 @@
     "tnsca-CO-239-CGL-26-27": "d39c18d6c50c",
     "tnsca-CO-247-CHE-26-27": "04895b071f2a",
     "tnsca-CO-252-KGI-26-27": "38e3eceda493",
+    "tnsca-CO-254-CUD-26-27": "409b120361f9",
     "tnsca-INT-06-CBE-26-27": "5c2e9eb21644",
     "tnsca-RR-18-CBE-26-27": "7a44d63c7512",
     "tnsca-RBR-06-CBE-26-27": "949d72eb459d",
@@ -96,6 +97,7 @@
     "tnsca-CO-251-CGL-26-27": "b070f0825301",
     "tnsca-RFR-23-DPI-26-27": "6fd90a06e601",
     "tnsca-CO-225-CHE-26-27": "c25250f20175",
+    "tnsca-RR-28-CHE-26-27": "2f400094ca07",
     "tnsca-IM-45-TN-26-27": "39e7bf6c776a",
     "tnsca-IM-46-TN-26-27": "69fa27d0c48f",
     "tnsca-IM-47-TN-26-28": "417630c5e943",
@@ -110,7 +112,6 @@
     "tnsca-CO-243-CHE-26-27": "8438bc6b8353",
     "tnsca-CO-253-RAN-26-27": "ebd4cf359d14",
     "tnsca-RO-33-CGL-26-27": "d4fe70034dd5",
-    "tnsca-RR-28-CHE-26-27": "905463aee796",
     "tnsca-CO-228-CBE-26-27": "fc6dc4345af3",
     "tnsca-CO-230-CGL-26-27": "1fe546e9b38b",
     "tnsca-CO-233-CGL-26-27": "a7d0162ade4d",
@@ -450,6 +451,11 @@
         "brochure_url": null,
         "register_url": null
       },
+      "tnsca-CO-254-CUD-26-27": {
+        "sig": "409b120361f9",
+        "brochure_url": null,
+        "register_url": null
+      },
       "tnsca-IM-45-TN-26-27": {
         "sig": "39e7bf6c776a",
         "brochure_url": "https://tamilchess.com/wp-content/uploads/2026/07/5th_SakthiGroup_IMNorm_2027-1.pdf",
@@ -626,7 +632,7 @@
         "register_url": null
       },
       "tnsca-RR-28-CHE-26-27": {
-        "sig": "905463aee796",
+        "sig": "2f400094ca07",
         "brochure_url": null,
         "register_url": null
       },
@@ -8361,6 +8367,62 @@
       "overridden": null
     },
     {
+      "id": "tnsca-CO-254-CUD-26-27",
+      "codes": [
+        "CO-254/CUD/26-27"
+      ],
+      "name": "2nd State Level Children’s Chess Tournament 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "place_text": "Cuddalore, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "city": "Cuddalore",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "tnsca",
+      "source_url": "https://tamilchess.com/events/2nd-state-level-childrens-chess-tournament-2027/",
+      "sources": [
+        {
+          "source": "tnsca",
+          "source_url": "https://tamilchess.com/events/2nd-state-level-childrens-chess-tournament-2027/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "tnsca",
+      "verified": true,
+      "group_id": "tnsca-CO-254-CUD-26-27",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "tnsca-RFR-10-CHE-26-27",
       "codes": [
         "RFR-10/CHE/26-27"
@@ -9089,6 +9151,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-26",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "tnsca-RR-28-CHE-26-27",
+      "codes": [
+        "RR-28/CHE/26-27"
+      ],
+      "name": "17th BBCF International FIDE Rated Below 1650 Chess Tournament",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "place_text": "Chennai, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "tnsca",
+      "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
+      "sources": [
+        {
+          "source": "tnsca",
+          "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "tnsca",
+      "verified": true,
+      "group_id": "tnsca-RR-28-CHE-26-27",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
       "gone_from_source": false,
       "cancelled": false,
@@ -9875,62 +9993,6 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-25",
-      "gone_from_source": false,
-      "cancelled": false,
-      "hidden": false,
-      "note": null,
-      "overridden": null
-    },
-    {
-      "id": "tnsca-RR-28-CHE-26-27",
-      "codes": [
-        "RR-28/CHE/26-27"
-      ],
-      "name": "17th BBCF International FIDE Rated Below 1650 Chess Tournament",
-      "start": "2027-02-05",
-      "end": "2027-02-07",
-      "place_text": "Chennai, Tamil Nadu",
-      "state": "Tamil Nadu",
-      "city": "Chennai",
-      "country": "IN",
-      "brochure_url": null,
-      "source": "tnsca",
-      "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
-      "sources": [
-        {
-          "source": "tnsca",
-          "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
-          "register_url": null
-        }
-      ],
-      "listed_by": "tnsca",
-      "verified": true,
-      "group_id": "tnsca-RR-28-CHE-26-27",
-      "merged_into": null,
-      "also_listed_on": [],
-      "register_url": null,
-      "results_url": null,
-      "registration_deadline": null,
-      "organiser": null,
-      "tags": {
-        "formats": [],
-        "fide_rated": true,
-        "fide_how": "stated",
-        "age": [],
-        "open": null,
-        "girls": null,
-        "categories": []
-      },
-      "flags": {
-        "dates_suspect": false,
-        "code_expanded": false,
-        "code_unclear": false,
-        "possible_duplicate_of": null
-      },
-      "raw_dates": null,
-      "dates_from": null,
-      "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
       "gone_from_source": false,
       "cancelled": false,

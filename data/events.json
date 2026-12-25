@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-25T06:47:49+05:30",
+  "generated_at": "2026-12-25T15:54:13+05:30",
   "events": [
     {
       "id": "aicf-461056",
@@ -131560,7 +131560,7 @@
         "dates_suspect": false,
         "code_expanded": false,
         "code_unclear": false,
-        "possible_duplicate_of": null
+        "possible_duplicate_of": "tnsca-CO-254-CUD-26-27"
       },
       "raw_dates": null,
       "dates_from": null,
@@ -133048,6 +133048,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "tnsca-CO-254-CUD-26-27",
+      "codes": [
+        "CO-254/CUD/26-27"
+      ],
+      "name": "2nd State Level Children’s Chess Tournament 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "place_text": "Cuddalore, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "city": "Cuddalore",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "tnsca",
+      "source_url": "https://tamilchess.com/events/2nd-state-level-childrens-chess-tournament-2027/",
+      "sources": [
+        {
+          "source": "tnsca",
+          "source_url": "https://tamilchess.com/events/2nd-state-level-childrens-chess-tournament-2027/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "tnsca",
+      "verified": true,
+      "group_id": "tnsca-CO-254-CUD-26-27",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "gone_from_source": false,
       "cancelled": false,
@@ -136408,6 +136464,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1919",
+      "codes": [],
+      "name": "PRINCE SHRI VENKATESHWARA ARTS & SCIENCE COLLEGE TN STATE LEVEL CHILDREN CHESS TOURNAMENT – 24 JAN",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "Prince Shri Venkateshwara Arts and Science College, Gowrivakkam, Chennai – 600 073.",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/24%20JAN-%20TN%20STATE%20TMT%20-%20GM%20CHESS%20&%20PRINCE%20VENKATESHWARA.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1919",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1919",
+          "register_url": "https://www.chessfee.com/treg.php?id=1919"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "tnsca-CO-240-CGL-26-27",
+      "merged_into": "tnsca-CO-240-CGL-26-27",
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1919",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. G. Masilamani",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1535095",
       "codes": [
         "506782"
@@ -136875,7 +136987,7 @@
       "state": "Tamil Nadu",
       "city": "Chengalpattu",
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/24%20JAN-%20TN%20STATE%20TMT%20-%20GM%20CHESS%20&%20PRINCE%20VENKATESHWARA.pdf",
       "source": "tnsca",
       "source_url": "https://tamilchess.com/events/prince-shri-venkateshwara-arts-science-college-state-level-children-chess-tournament-2026-2/",
       "sources": [
@@ -136883,17 +136995,30 @@
           "source": "tnsca",
           "source_url": "https://tamilchess.com/events/prince-shri-venkateshwara-arts-science-college-state-level-children-chess-tournament-2026-2/",
           "register_url": null
+        },
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1919",
+          "register_url": "https://www.chessfee.com/treg.php?id=1919"
         }
       ],
       "listed_by": "tnsca",
       "verified": true,
       "group_id": "tnsca-CO-240-CGL-26-27",
       "merged_into": null,
-      "also_listed_on": [],
-      "register_url": null,
+      "also_listed_on": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1919",
+          "register_url": "https://www.chessfee.com/treg.php?id=1919",
+          "results_url": null,
+          "brochure_url": "https://www.chessfee.com/admin/Brochure/24%20JAN-%20TN%20STATE%20TMT%20-%20GM%20CHESS%20&%20PRINCE%20VENKATESHWARA.pdf"
+        }
+      ],
+      "register_url": "https://www.chessfee.com/treg.php?id=1919",
       "results_url": null,
       "registration_deadline": null,
-      "organiser": null,
+      "organiser": "Mr. G. Masilamani",
       "tags": {
         "formats": [],
         "fide_rated": null,
@@ -136901,7 +137026,9 @@
         "age": [],
         "open": null,
         "girls": null,
-        "categories": []
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
       },
       "flags": {
         "dates_suspect": false,
@@ -137741,6 +137868,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-26",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "tnsca-RR-28-CHE-26-27",
+      "codes": [
+        "RR-28/CHE/26-27"
+      ],
+      "name": "17th BBCF International FIDE Rated Below 1650 Chess Tournament",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "place_text": "Chennai, Tamil Nadu",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "tnsca",
+      "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
+      "sources": [
+        {
+          "source": "tnsca",
+          "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "tnsca",
+      "verified": true,
+      "group_id": "tnsca-RR-28-CHE-26-27",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
       "gone_from_source": false,
       "cancelled": false,
@@ -139535,6 +139718,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1918",
+      "codes": [],
+      "name": "MADURAI - 10th TN State Level Children's Chess Tournament 2027 – 31 JAN",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "place_text": "Keren Schools, K.Puliyankulam, Checkanurani, Madurai 625 514.",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/10th%20TN%20State%20level%20Chess%20Tournament.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1918",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1918",
+          "register_url": "https://www.chessfee.com/treg.php?id=1918"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1918",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1918",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Chanakya Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": "tnsca-CO-237-MDU-26-27"
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1554954",
       "codes": [
         "510448"
@@ -140371,73 +140610,16 @@
       "overridden": null
     },
     {
-      "id": "tnsca-RR-28-CHE-26-27",
-      "codes": [
-        "RR-28/CHE/26-27"
-      ],
-      "name": "17th BBCF International FIDE Rated Below 1650 Chess Tournament",
-      "start": "2027-02-05",
-      "end": "2027-02-07",
-      "place_text": "Chennai, Tamil Nadu",
-      "state": "Tamil Nadu",
-      "city": "Chennai",
-      "country": "IN",
-      "brochure_url": null,
-      "source": "tnsca",
-      "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
-      "sources": [
-        {
-          "source": "tnsca",
-          "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
-          "register_url": null
-        }
-      ],
-      "listed_by": "tnsca",
-      "verified": true,
-      "group_id": "aicf-507612",
-      "merged_into": "aicf-507612",
-      "also_listed_on": [],
-      "register_url": null,
-      "results_url": null,
-      "registration_deadline": null,
-      "organiser": null,
-      "tags": {
-        "formats": [],
-        "fide_rated": true,
-        "fide_how": "stated",
-        "age": [],
-        "open": null,
-        "girls": null,
-        "categories": []
-      },
-      "flags": {
-        "dates_suspect": false,
-        "code_expanded": false,
-        "code_unclear": false,
-        "possible_duplicate_of": null
-      },
-      "raw_dates": null,
-      "dates_from": null,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "gone_from_source": false,
-      "cancelled": false,
-      "hidden": false,
-      "note": null,
-      "overridden": null
-    },
-    {
       "id": "aicf-507612",
       "codes": [
-        "507612",
-        "RR-28/CHE/26-27"
+        "507612"
       ],
       "name": "17th BBCF International FIDE Below 1650 Rated Chess Tournament",
       "start": "2027-02-06",
       "end": "2027-02-07",
       "place_text": "Tamil Nadu",
       "state": "Tamil Nadu",
-      "city": "Chennai",
+      "city": null,
       "country": "IN",
       "brochure_url": null,
       "source": "aicf",
@@ -140447,26 +140629,13 @@
           "source": "aicf",
           "source_url": "https://aicf.in/all-events/",
           "register_url": null
-        },
-        {
-          "source": "tnsca",
-          "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
-          "register_url": null
         }
       ],
       "listed_by": "aicf",
       "verified": true,
       "group_id": "aicf-507612",
       "merged_into": null,
-      "also_listed_on": [
-        {
-          "source": "tnsca",
-          "source_url": "https://tamilchess.com/events/17th-bbcf-international-fide-rated-below-1650-chess-tournament/",
-          "register_url": null,
-          "results_url": null,
-          "brochure_url": null
-        }
-      ],
+      "also_listed_on": [],
       "register_url": null,
       "results_url": null,
       "registration_deadline": null,
@@ -141712,6 +141881,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-24",
+      "last_seen": "2026-12-25",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1920",
+      "codes": [],
+      "name": "CAPA 8TH INTERNATIONAL FIDE RATED RAPID CHESS TOURNAMENT 2027 – 14 FEB",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "place_text": "HALL OF CHESS, JAWAHARLAL NEHRU STADIUM, PERIAMET, CHENNAI",
+      "state": "Tamil Nadu",
+      "city": "CHENNAI",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1920",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1920",
+          "register_url": "https://www.chessfee.com/treg.php?id=1920"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1920",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1920",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Capa Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "FIDE RAPID TMT - PRIZE MONEY Rs. 4,00,000/-"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": "tnsca-RFR-31-CHE-26-27"
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "gone_from_source": false,
       "cancelled": false,

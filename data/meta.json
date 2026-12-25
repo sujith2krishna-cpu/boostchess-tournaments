@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-25T06:47:49+05:30",
-  "last_run_at": "2026-12-25T06:47:49+05:30",
-  "scraped_count": 833,
+  "generated_at": "2026-12-25T15:54:13+05:30",
+  "last_run_at": "2026-12-25T15:54:13+05:30",
+  "scraped_count": 837,
   "manual_count": 0,
-  "total": 2506,
+  "total": 2510,
   "suspect_dates_count": 14,
   "missing_state_count": 494,
   "gone_from_source_count": 1673,
-  "groups_count": 2301,
+  "groups_count": 2305,
   "merged_count": 205,
-  "possible_duplicates_count": 40,
+  "possible_duplicates_count": 43,
   "sources": {
     "aicf": {
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-25T00:12:43+05:30",
+      "last_success": "2026-12-25T15:54:13+05:30",
       "last_error": {
         "at": "2026-12-24T02:09:43+05:30",
         "message": "robots.txt of https://aicf.in could not be read (Could not fetch https://aicf.in/robots.txt: network problem: HTTPSConnectionPool(host='aicf.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='aicf.in', port=443) at 0x7fba2a9da210>, 'Connection to aicf.in timed out. (connect timeout=30)')).); skipping the site to be safe."
       },
       "failures_in_a_row": 0,
       "count": 484,
-      "next_due": "2026-12-25T12:12:43+05:30"
+      "next_due": "2026-12-26T03:54:13+05:30"
     },
     "kca": {
       "enabled": true,
@@ -38,14 +38,14 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-25T00:12:43+05:30",
+      "last_success": "2026-12-25T15:54:13+05:30",
       "last_error": {
         "at": "2026-12-24T02:09:43+05:30",
         "message": "robots.txt of https://tamilchess.com could not be read (Could not fetch https://tamilchess.com/robots.txt: network problem: HTTPSConnectionPool(host='tamilchess.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='tamilchess.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")).); skipping the site to be safe."
       },
       "failures_in_a_row": 0,
-      "count": 142,
-      "next_due": "2026-12-25T12:12:43+05:30"
+      "count": 143,
+      "next_due": "2026-12-26T03:54:13+05:30"
     },
     "ksca": {
       "enabled": true,
@@ -61,27 +61,27 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-25T00:12:43+05:30",
+      "last_success": "2026-12-25T15:54:13+05:30",
       "last_error": {
         "at": "2026-12-24T02:09:43+05:30",
         "message": "robots.txt of https://upchess.org could not be read (Could not fetch https://upchess.org/robots.txt: network problem: HTTPSConnectionPool(host='upchess.org', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='upchess.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")).); skipping the site to be safe."
       },
       "failures_in_a_row": 0,
       "count": 8,
-      "next_due": "2026-12-25T12:12:43+05:30"
+      "next_due": "2026-12-26T03:54:13+05:30"
     },
     "aoca": {
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-25T00:12:43+05:30",
+      "last_success": "2026-12-25T15:54:13+05:30",
       "last_error": {
         "at": "2026-12-24T02:09:43+05:30",
         "message": "robots.txt of https://odishachess.com could not be read (Could not fetch https://odishachess.com/robots.txt: network problem: HTTPSConnectionPool(host='odishachess.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='odishachess.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")).); skipping the site to be safe."
       },
       "failures_in_a_row": 0,
       "count": 3,
-      "next_due": "2026-12-25T12:12:43+05:30"
+      "next_due": "2026-12-26T03:54:13+05:30"
     },
     "abca": {
       "enabled": true,
@@ -97,14 +97,14 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-25T00:12:43+05:30",
+      "last_success": "2026-12-25T15:54:13+05:30",
       "last_error": {
         "at": "2026-12-24T02:09:43+05:30",
         "message": "chessfee returned 0 events, fewer than half of the 36 from the previous run. Its previous events were kept."
       },
       "failures_in_a_row": 0,
-      "count": 38,
-      "next_due": "2026-12-25T12:12:43+05:30"
+      "count": 41,
+      "next_due": "2026-12-26T03:54:13+05:30"
     },
     "chessresults_ind": {
       "enabled": true,
