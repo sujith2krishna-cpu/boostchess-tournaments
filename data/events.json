@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-26T15:20:45+05:30",
+  "generated_at": "2026-12-26T23:09:17+05:30",
   "events": [
     {
       "id": "aicf-461056",
@@ -125847,7 +125847,7 @@
       "dates_from": null,
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-26",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -125905,7 +125905,7 @@
       "dates_from": null,
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-26",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -125961,7 +125961,7 @@
       "dates_from": null,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-26",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -126017,7 +126017,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-26",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -126073,7 +126073,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-26",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -131288,7 +131288,7 @@
       "state": "Tamil Nadu",
       "city": "Tirupur",
       "country": "IN",
-      "brochure_url": "https://www.chessfee.com/admin/Brochure/2-3%20JAN-TDCA_Open_Championship%202026-2027.pdf",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/TDCA_Open_Championship_2026-27%20NEW.pdf",
       "source": "chessfee",
       "source_url": "https://www.chessfee.com/tmt_details.php?id=1908",
       "sources": [
@@ -135695,6 +135695,62 @@
       "overridden": null
     },
     {
+      "id": "chessfee-1923",
+      "codes": [],
+      "name": "KRISHNAGIRI - We The Leaders 1st TN State Level Children’s & Open Chess Tournament 2027 – 10 JAN",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "place_text": "Srivaari Mahal, NH 77, Vengadathanpatti, Uthangarai, Krishnagiri District – 635207.",
+      "state": "Tamil Nadu",
+      "city": "Krishnagiri",
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/WTL_tournney%202027.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1923",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1923",
+          "register_url": "https://www.chessfee.com/treg.php?id=1923"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "tnsca-CO-252-KGI-26-27",
+      "merged_into": "tnsca-CO-252-KGI-26-27",
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1923",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Mr. LOKESH N",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1547647",
       "codes": [
         "512526"
@@ -136741,7 +136797,7 @@
       "state": "Tamil Nadu",
       "city": "Krishnagiri",
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/WTL_tournney%202027.pdf",
       "source": "tnsca",
       "source_url": "https://tamilchess.com/events/we-the-leaders-1st-state-level-childrens-and-open-chess-tournament/",
       "sources": [
@@ -136749,17 +136805,30 @@
           "source": "tnsca",
           "source_url": "https://tamilchess.com/events/we-the-leaders-1st-state-level-childrens-and-open-chess-tournament/",
           "register_url": null
+        },
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1923",
+          "register_url": "https://www.chessfee.com/treg.php?id=1923"
         }
       ],
       "listed_by": "tnsca",
       "verified": true,
       "group_id": "tnsca-CO-252-KGI-26-27",
       "merged_into": null,
-      "also_listed_on": [],
-      "register_url": null,
+      "also_listed_on": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1923",
+          "register_url": "https://www.chessfee.com/treg.php?id=1923",
+          "results_url": null,
+          "brochure_url": "https://www.chessfee.com/admin/Brochure/WTL_tournney%202027.pdf"
+        }
+      ],
+      "register_url": "https://www.chessfee.com/treg.php?id=1923",
       "results_url": null,
       "registration_deadline": null,
-      "organiser": null,
+      "organiser": "Mr. LOKESH N",
       "tags": {
         "formats": [],
         "fide_rated": null,
@@ -136767,7 +136836,9 @@
         "age": [],
         "open": true,
         "girls": null,
-        "categories": []
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
       },
       "flags": {
         "dates_suspect": false,
@@ -140242,6 +140313,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessfee-1922",
+      "codes": [],
+      "name": "1st Thamizh Chess Academy’s TN StateLevel Children’s Chess Tournament 2027 – 24 JAN",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "Mahalakshmi Vidya Mandir, Temple Town Road, Chromepet.",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/24%20JAN%20THAMIZH%20CHESS%20-%20TN%20STATE%20TMT.pdf",
+      "source": "chessfee",
+      "source_url": "https://www.chessfee.com/tmt_details.php?id=1922",
+      "sources": [
+        {
+          "source": "chessfee",
+          "source_url": "https://www.chessfee.com/tmt_details.php?id=1922",
+          "register_url": "https://www.chessfee.com/treg.php?id=1922"
+        }
+      ],
+      "listed_by": "chessfee",
+      "verified": false,
+      "group_id": "chessfee-1922",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.chessfee.com/treg.php?id=1922",
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": "Thamizh Chess Academy",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "TAMILNADU STATE LEVEL - only TAMILNADU PLAYERS"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": "tnsca-CO-251-CGL-26-27"
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "gone_from_source": false,
       "cancelled": false,
@@ -145628,7 +145755,7 @@
       "state": "Tamil Nadu",
       "city": "CHENNAI",
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://www.chessfee.com/admin/Brochure/FIDE%20RAPID-Capa%20Chess%20Academy%20Tournament%202027-14%20FEB.pdf",
       "source": "chessfee",
       "source_url": "https://www.chessfee.com/tmt_details.php?id=1920",
       "sources": [
@@ -146308,10 +146435,9 @@
     {
       "id": "aicf-503298",
       "codes": [
-        "503298",
-        "RR-27/KKI/26-27"
+        "503298"
       ],
-      "name": "DRAGON CHESS ACADEMY 2ND INTERNATIONAL BELOW 1700 FIDE CHESS TOURNAMENT",
+      "name": "DRAGON CHESS ACADEMY 2ND INTERNATIONAL BELOW 1750 FIDE CHESS TOURNAMENT",
       "start": "2027-02-26",
       "end": "2027-02-28",
       "place_text": "Kanyakumari",
@@ -146326,26 +146452,13 @@
           "source": "aicf",
           "source_url": "https://aicf.in/all-events/",
           "register_url": null
-        },
-        {
-          "source": "tnsca",
-          "source_url": "https://tamilchess.com/events/dragon-chess-academy-2nd-international-below-1700-fide-chess-tournament-2027/",
-          "register_url": null
         }
       ],
       "listed_by": "aicf",
       "verified": true,
       "group_id": "aicf-503298",
       "merged_into": null,
-      "also_listed_on": [
-        {
-          "source": "tnsca",
-          "source_url": "https://tamilchess.com/events/dragon-chess-academy-2nd-international-below-1700-fide-chess-tournament-2027/",
-          "register_url": null,
-          "results_url": null,
-          "brochure_url": null
-        }
-      ],
+      "also_listed_on": [],
       "register_url": null,
       "results_url": null,
       "registration_deadline": null,
@@ -146399,8 +146512,8 @@
       ],
       "listed_by": "tnsca",
       "verified": true,
-      "group_id": "aicf-503298",
-      "merged_into": "aicf-503298",
+      "group_id": "tnsca-RR-27-KKI-26-27",
+      "merged_into": null,
       "also_listed_on": [],
       "register_url": null,
       "results_url": null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:20:45+05:30",
+  "generated_at": "2026-12-26T23:09:17+05:30",
   "today": "2026-12-26",
   "windows": {
     "next_30_days": {
@@ -19,38 +19,38 @@
   },
   "overall": {
     "next_30_days": {
-      "events": 296,
+      "events": 297,
       "fully_known": 40,
       "fully_known_pct": 13.5,
-      "unknown_format": 83,
-      "unknown_format_pct": 28.0,
-      "unknown_fide": 245,
+      "unknown_format": 84,
+      "unknown_format_pct": 28.3,
+      "unknown_fide": 246,
       "unknown_fide_pct": 82.8,
       "no_state": 48,
       "no_state_pct": 16.2,
       "suspect_dates": 0,
       "suspect_dates_pct": 0.0,
-      "no_register_link": 233,
-      "no_register_link_pct": 78.7,
-      "no_brochure": 187,
-      "no_brochure_pct": 63.2
+      "no_register_link": 232,
+      "no_register_link_pct": 78.1,
+      "no_brochure": 186,
+      "no_brochure_pct": 62.6
     },
     "upcoming": {
-      "events": 410,
+      "events": 412,
       "fully_known": 55,
-      "fully_known_pct": 13.4,
-      "unknown_format": 158,
-      "unknown_format_pct": 38.5,
-      "unknown_fide": 289,
-      "unknown_fide_pct": 70.5,
+      "fully_known_pct": 13.3,
+      "unknown_format": 160,
+      "unknown_format_pct": 38.8,
+      "unknown_fide": 290,
+      "unknown_fide_pct": 70.4,
       "no_state": 54,
-      "no_state_pct": 13.2,
+      "no_state_pct": 13.1,
       "suspect_dates": 4,
       "suspect_dates_pct": 1.0,
       "no_register_link": 328,
-      "no_register_link_pct": 80.0,
-      "no_brochure": 260,
-      "no_brochure_pct": 63.4
+      "no_register_link_pct": 79.6,
+      "no_brochure": 259,
+      "no_brochure_pct": 62.9
     }
   },
   "sources": {
@@ -175,27 +175,27 @@
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
-        "no_register_link": 14,
-        "no_register_link_pct": 82.4,
-        "no_brochure": 12,
-        "no_brochure_pct": 70.6
+        "no_register_link": 13,
+        "no_register_link_pct": 76.5,
+        "no_brochure": 11,
+        "no_brochure_pct": 64.7
       },
       "upcoming": {
-        "events": 56,
+        "events": 57,
         "fully_known": 0,
         "fully_known_pct": 0.0,
-        "unknown_format": 50,
-        "unknown_format_pct": 89.3,
+        "unknown_format": 51,
+        "unknown_format_pct": 89.5,
         "unknown_fide": 39,
-        "unknown_fide_pct": 69.6,
+        "unknown_fide_pct": 68.4,
         "no_state": 0,
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
         "no_register_link": 50,
-        "no_register_link_pct": 89.3,
+        "no_register_link_pct": 87.7,
         "no_brochure": 48,
-        "no_brochure_pct": 85.7
+        "no_brochure_pct": 84.2
       }
     },
     "ksca": {
@@ -344,12 +344,12 @@
     },
     "chessfee": {
       "next_30_days": {
-        "events": 20,
+        "events": 21,
         "fully_known": 0,
         "fully_known_pct": 0.0,
-        "unknown_format": 19,
-        "unknown_format_pct": 95.0,
-        "unknown_fide": 20,
+        "unknown_format": 20,
+        "unknown_format_pct": 95.2,
+        "unknown_fide": 21,
         "unknown_fide_pct": 100.0,
         "no_state": 0,
         "no_state_pct": 0.0,
@@ -361,21 +361,21 @@
         "no_brochure_pct": 0.0
       },
       "upcoming": {
-        "events": 30,
+        "events": 31,
         "fully_known": 2,
-        "fully_known_pct": 6.7,
-        "unknown_format": 26,
-        "unknown_format_pct": 86.7,
-        "unknown_fide": 27,
-        "unknown_fide_pct": 90.0,
+        "fully_known_pct": 6.5,
+        "unknown_format": 27,
+        "unknown_format_pct": 87.1,
+        "unknown_fide": 28,
+        "unknown_fide_pct": 90.3,
         "no_state": 0,
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
         "no_register_link": 0,
         "no_register_link_pct": 0.0,
-        "no_brochure": 1,
-        "no_brochure_pct": 3.3
+        "no_brochure": 0,
+        "no_brochure_pct": 0.0
       }
     },
     "chessresults_ind": {
@@ -453,13 +453,13 @@
   },
   "alerts": [],
   "review": {
-    "missing": 258,
+    "missing": 259,
     "dates_disagree": 3,
-    "possible_duplicates": 44
+    "possible_duplicates": 45
   },
   "states": {
     "window": "upcoming",
-    "events": 410,
+    "events": 412,
     "by_state": {
       "Andaman and Nicobar Islands": 0,
       "Andhra Pradesh": 4,
@@ -491,7 +491,7 @@
       "Punjab": 0,
       "Rajasthan": 6,
       "Sikkim": 0,
-      "Tamil Nadu": 138,
+      "Tamil Nadu": 140,
       "Telangana": 13,
       "Tripura": 1,
       "Uttar Pradesh": 11,
