@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:08:17+05:30",
+  "generated_at": "2026-12-27T18:37:52+05:30",
   "today": "2026-12-27",
   "windows": {
     "next_30_days": {
@@ -30,8 +30,8 @@
       "no_state_pct": 9.8,
       "suspect_dates": 0,
       "suspect_dates_pct": 0.0,
-      "no_register_link": 191,
-      "no_register_link_pct": 74.6,
+      "no_register_link": 190,
+      "no_register_link_pct": 74.2,
       "no_brochure": 151,
       "no_brochure_pct": 59.0
     },
@@ -47,8 +47,8 @@
       "no_state_pct": 8.4,
       "suspect_dates": 4,
       "suspect_dates_pct": 1.1,
-      "no_register_link": 286,
-      "no_register_link_pct": 77.9,
+      "no_register_link": 285,
+      "no_register_link_pct": 77.7,
       "no_brochure": 222,
       "no_brochure_pct": 60.5
     }
@@ -175,8 +175,8 @@
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
-        "no_register_link": 13,
-        "no_register_link_pct": 72.2,
+        "no_register_link": 12,
+        "no_register_link_pct": 66.7,
         "no_brochure": 11,
         "no_brochure_pct": 61.1
       },
@@ -192,8 +192,8 @@
         "no_state_pct": 0.0,
         "suspect_dates": 0,
         "suspect_dates_pct": 0.0,
-        "no_register_link": 50,
-        "no_register_link_pct": 87.7,
+        "no_register_link": 49,
+        "no_register_link_pct": 86.0,
         "no_brochure": 48,
         "no_brochure_pct": 84.2
       }
