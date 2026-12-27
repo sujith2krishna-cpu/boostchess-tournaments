@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-27T18:37:52+05:30",
-  "last_run_at": "2026-12-27T18:37:52+05:30",
-  "scraped_count": 813,
+  "generated_at": "2026-12-28T01:12:05+05:30",
+  "last_run_at": "2026-12-28T01:12:05+05:30",
+  "scraped_count": 816,
   "manual_count": 0,
-  "total": 2614,
+  "total": 2646,
   "suspect_dates_count": 14,
-  "missing_state_count": 508,
-  "gone_from_source_count": 1801,
-  "groups_count": 2408,
-  "merged_count": 206,
-  "possible_duplicates_count": 45,
+  "missing_state_count": 518,
+  "gone_from_source_count": 1830,
+  "groups_count": 2437,
+  "merged_count": 209,
+  "possible_duplicates_count": 44,
   "sources": {
     "aicf": {
       "enabled": true,
@@ -28,11 +28,11 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-27T11:08:17+05:30",
+      "last_success": "2026-12-28T01:12:05+05:30",
       "last_error": null,
       "failures_in_a_row": 0,
       "count": 21,
-      "next_due": "2026-12-27T23:08:17+05:30"
+      "next_due": "2026-12-28T13:12:05+05:30"
     },
     "tnsca": {
       "enabled": true,
@@ -51,11 +51,11 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-27T11:08:17+05:30",
+      "last_success": "2026-12-28T01:12:05+05:30",
       "last_error": null,
       "failures_in_a_row": 0,
-      "count": 25,
-      "next_due": "2026-12-27T23:08:17+05:30"
+      "count": 22,
+      "next_due": "2026-12-28T13:12:05+05:30"
     },
     "upcsa": {
       "enabled": true,
@@ -87,11 +87,11 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-27T11:08:17+05:30",
+      "last_success": "2026-12-28T01:12:05+05:30",
       "last_error": null,
       "failures_in_a_row": 0,
       "count": 1,
-      "next_due": "2026-12-27T23:08:17+05:30"
+      "next_due": "2026-12-28T13:12:05+05:30"
     },
     "chessfee": {
       "enabled": true,
@@ -110,11 +110,11 @@
       "enabled": true,
       "status": "ok",
       "message": null,
-      "last_success": "2026-12-27T11:08:17+05:30",
+      "last_success": "2026-12-28T01:12:05+05:30",
       "last_error": null,
       "failures_in_a_row": 0,
-      "count": 89,
-      "next_due": "2026-12-27T23:08:17+05:30"
+      "count": 95,
+      "next_due": "2026-12-28T13:12:05+05:30"
     },
     "chessbase_calendar": {
       "enabled": false,
