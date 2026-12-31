@@ -451,6 +451,34 @@ def test_a_date_of_birth_is_removed_from_every_piece_of_text(text, kept):
     assert strip_birth_dates(text) == text or "2014" not in strip_birth_dates(text)
 
 
+BIRTH_LABEL = r"(?i)\b(?:d\.?o\.?b\b|date\s+of\s+birth|birth\s*date|born\s+on)"  # what the check below looks for
+
+
+@pytest.mark.parametrize("text, kept", [
+    # 28 Dec 2026: this name got into the data and stopped every run after it
+    ("1st All India Under-08 Chess Festival (Born on or after 01.01.2018 can Participate) at Tiruchengode",
+     "1st All India Under-08 Chess Festival (Born from 01.01.2018 can Participate) at Tiruchengode"),
+    ("Under-9, born on/after 1 Jan 2018", "Under-9, born from 1 Jan 2018"),
+    ("DOB on or after 01-01-2016 only", "born from 01-01-2016 only"),
+    ("Veterans born on or before 31.12.1966", "Veterans born up to 31.12.1966"),
+    ("Bring a DOB certificate", "Bring a certificate"),
+    ("Date of Birth proof needed", "proof needed"),
+])
+def test_an_age_rule_stays_without_the_words_of_a_date_of_birth(text, kept):
+    cleaned = strip_phones(text)
+    assert cleaned.lower() == kept.lower()
+    assert not re.search(BIRTH_LABEL, cleaned)
+    assert strip_phones(cleaned) == cleaned  # stable: the next run changes nothing
+
+
+def test_no_event_is_written_with_a_date_of_birth_label_whatever_module_it_came_from():
+    event = be.canonical({"id": "aicf-1", "source": "aicf", "name": "Under-8 Open (Born on or after 01.01.2018)",
+                          "place_text": "Hall, DOB: 12-03-2014", "organiser": "X", "note": "born on 12/03/2014",
+                          "first_seen": "2026-12-28", "last_seen": "2026-12-28"})
+    assert event["name"] == "Under-8 Open (Born from 01.01.2018)" and event["note"] is None
+    assert not re.search(BIRTH_LABEL + "|2014", json.dumps(event))
+
+
 def test_no_date_of_birth_reaches_a_record_from_the_new_or_old_parsers():
     # made-up rows (fake names, fake dates) as a careless page might write them
     label = "Under 11 (Telangana-style list: Fake Kid DOB: 01-02-2015)\n483174/OD(S)/2026"
