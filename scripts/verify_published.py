@@ -3,11 +3,12 @@
 
     python scripts/verify_published.py https://<user>.github.io/<repo>/
 
-Fetches events.json, meta.json, quality.json and review.csv from the live site and
+Fetches events.json, meta.json, quality.json, review.csv and details.json from the live site and
 checks: the answer is 200, the JSON files are valid JSON, the schema_version is the one
 this code writes, quality.json has its target, overall, sources and review parts,
 its per-state counts add up to its upcoming events, review.csv has the review columns, its
-counts match quality.json, and the site sends
+counts match quality.json, details.json (the Google Sheet) has the right shape and only tournaments
+of events.json (a sheet that could not be read is shown, not a failure), and the site sends
 `Access-Control-Allow-Origin: *` (the website reads the files from the browser).
 Prints the headers it saw. Exit code 0 = all good, 1 = something is wrong.
 """
@@ -27,8 +28,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from eventlib import SCHEMA_VERSION, USER_AGENT  # noqa: E402
 from quality import REVIEW_COLUMNS  # noqa: E402
+import sheet_details  # noqa: E402
 
-FILES = ("events.json", "meta.json", "quality.json", "review.csv")
+FILES = ("events.json", "meta.json", "quality.json", "review.csv", "details.json")
 QUALITY_PARTS = ("target", "overall", "sources", "review", "states")
 REVIEW_KINDS = {"missing": "missing", "dates_disagree": "dates_disagree",
                 "possible_duplicate": "possible_duplicates"}
@@ -81,6 +83,14 @@ def check_file(name: str, status: int, headers: dict, body: str) -> tuple[list[s
             thin = sorted(s for s, n in (states.get("by_state") or {}).items() if not n)
             shown.append(f"  upcoming by state: {len(thin)} states with none, "
                          f"no state {states.get('no_state')}, abroad {states.get('abroad')}")
+    elif name == "details.json":
+        wrong = _details_problems(name, data)
+        problems += wrong
+        if wrong:
+            data = None
+        else:
+            shown.append(f"  sheet details: {data['count']} tournaments, {len(data['waiting'])} waiting, "
+                         f"read_at {data['read_at']}" + ("" if data["ok"] else f"; NOT READ NOW: {data['error']}"))
     elif name == "review.csv":
         if not data or tuple(data[0]) != REVIEW_COLUMNS:
             problems.append(f"{name}: the first line is not the review columns "
@@ -98,6 +108,26 @@ def check_file(name: str, status: int, headers: dict, body: str) -> tuple[list[s
             shown.append(f"  {counts['missing']} to complete, {counts['dates_disagree']} dates disagree, "
                          f"{counts['possible_duplicates']} possible duplicates")
     return problems, shown, data
+
+
+def _details_problems(name: str, data) -> list[str]:
+    """details.json: its schema, its parts, and only known fields with usable values."""
+    if not isinstance(data, dict) or data.get("schema") != sheet_details.SCHEMA:
+        return [f"{name}: schema is not {sheet_details.SCHEMA}"]
+    missing = [k for k in ("read_at", "changed_at", "ok", "error", "count", "waiting", "details") if k not in data]
+    if missing:
+        return [f"{name}: has no {', '.join(missing)}"]
+    details, waiting = data["details"], data["waiting"]
+    if not isinstance(details, dict) or not isinstance(waiting, list) or data["count"] != len(details):
+        return [f"{name}: count is {data['count']!r}, but that is not the number of tournaments in details"]
+    for listing, fields in details.items():
+        if not isinstance(fields, dict) or not fields or any(
+                sheet_details.clean_value(k, v) != (v, None) if k in sheet_details.FIELDS else True
+                for k, v in fields.items()):
+            return [f"{name}: {listing} has a field or a value that should not be there"]
+    if data["ok"] is not True and not data["error"]:
+        return [f"{name}: ok is not true, but no error is given"]
+    return []
 
 
 def _state_problems(name: str, data: dict) -> list[str]:
@@ -118,6 +148,12 @@ def _state_problems(name: str, data: dict) -> list[str]:
 def check_together(read: dict) -> list[str]:
     """Problems that show only when two files are compared: the review counts in
     quality.json must be the lines in review.csv (both come from the same build)."""
+    events, sheet = read.get("events.json"), read.get("details.json")
+    if isinstance(events, dict) and isinstance(events.get("events"), list) and sheet:
+        ids = {e.get("id") for e in events["events"] if isinstance(e, dict)}
+        unknown = [i for i in list(sheet["details"]) + sheet["waiting"] if i not in ids]
+        if unknown:
+            return [f"details.json: {unknown[0]} is not in events.json"]
     quality, review = read.get("quality.json"), read.get("review.csv")
     if not quality or not review:
         return []

@@ -270,12 +270,15 @@ def review_csv(*kinds):
 
 GOOD_QUALITY = quality_json()
 GOOD_REVIEW = review_csv("missing", "possible_duplicate")
+GOOD_DETAILS = json.dumps({"schema": 1, "read_at": None, "changed_at": None, "ok": True, "error": None, "count": 0,
+                           "waiting": [], "details": {}})
 
 
 def getter(events=(200, CORS, GOOD_EVENTS), meta=(200, CORS, "{}"), quality_file=(200, CORS, GOOD_QUALITY),
-           review=(200, CSV_CORS, GOOD_REVIEW)):
+           review=(200, CSV_CORS, GOOD_REVIEW), details=(200, CORS, GOOD_DETAILS)):
     answers = {"https://site.test/repo/events.json": events, "https://site.test/repo/meta.json": meta,
-               "https://site.test/repo/quality.json": quality_file, "https://site.test/repo/review.csv": review}
+               "https://site.test/repo/quality.json": quality_file, "https://site.test/repo/review.csv": review,
+               "https://site.test/repo/details.json": details}
     return lambda url: answers[url]
 
 
@@ -296,6 +299,10 @@ def test_published_files_that_are_right_pass_and_the_headers_are_shown():
     ({"quality_file": (200, CORS, json.dumps({"target": {}, "overall": {}}))}, "quality.json: has no sources, review"),
     ({"quality_file": (200, {}, GOOD_QUALITY)}, "quality.json: Access-Control-Allow-Origin is None"),
     ({"review": (404, {}, "")}, "review.csv: HTTP 404"),
+    ({"details": (404, {}, "")}, "details.json: HTTP 404"),
+    ({"details": (200, CORS, "{ not json")}, "details.json: not valid JSON"),
+    ({"details": (200, {}, GOOD_DETAILS)}, "details.json: Access-Control-Allow-Origin is None"),
+    ({"details": (200, CORS, "[]")}, "details.json: schema is not 1"),
     ({"review": (200, CSV_CORS, "id,name\nx,y\n")}, "review.csv: the first line is not the review columns"),
     ({"review": (200, CSV_CORS, "")}, "review.csv: the first line is not the review columns"),
     ({"review": (200, CSV_CORS, review_csv("missing", "something_else"))}, "review.csv: line 3 is not a review line"),

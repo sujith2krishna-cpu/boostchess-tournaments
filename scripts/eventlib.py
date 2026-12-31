@@ -611,6 +611,9 @@ def country_for(source: str | None, country: str | None = None) -> str | None:
     return None
 
 
+BIRTH_CHECKED = ("name", "place_text", "organiser", "note")  # free text of an event
+
+
 def canonical(event: dict) -> dict:
     """The event with keys in the one fixed order (and defaults filled in)."""
     tags_in = event.get("tags") or {}
@@ -647,6 +650,10 @@ def canonical(event: dict) -> dict:
             out[key] = copy.deepcopy(event[key])
         else:
             out[key] = copy.deepcopy(EVENT_DEFAULTS[key])
+    # The last guard before anything is written, whatever module or hand-edited file it came from.
+    for key in BIRTH_CHECKED:
+        if isinstance(out.get(key), str) and strip_birth_dates(out[key]) != out[key]:
+            out[key] = clean_text(strip_birth_dates(out[key])) or ("" if key == "name" else None)
     return out
 
 
@@ -716,9 +723,28 @@ _BIRTH_DATE = (r"(?:\d{1,4}[-/. ]\d{1,2}[-/. ]\d{1,4}"
 _BIRTH = re.compile(rf"(?i)\b{_BIRTH_LABEL}\s*[:\-–=]?\s*{_BIRTH_DATE}")
 
 
+# An age rule, not a person's date: "Born on or after 01.01.2018 can participate". Its date is a fact
+# about the tournament and stays, in words no date of birth uses: "Born from 01.01.2018".
+_AGE_RULE = re.compile(r"(?i)\b(?P<word>born|d\s*\.?\s*o\s*\.?\s*b\b\.?|date\s+of\s+birth|birth\s*date)"
+                       r"\s*[:\-–=]?\s*on\s*(?:or|and|/|&)\s*(?P<side>after|before)\b")
+# What is left of a label without a date we can read ("DOB proof needed", "born on 5th March").
+_BIRTH_WORDS = re.compile(r"(?i)\b(?:d\.?o\.?b\b\.?|date\s+of\s+birth|birth\s*date|born\s+on\b)\s*[:=]?")
+
+
+def _age_rule(match) -> str:
+    word = "Born" if match.group("word")[0].isupper() else "born"
+    return f"{word} {'from' if match.group('side').lower() == 'after' else 'up to'}"
+
+
 def strip_birth_dates(text) -> str:
-    """Remove a labelled date of birth ("DOB: 12-03-2014") from a piece of text."""
-    return _BIRTH.sub(" ", str(text or ""))
+    """Remove a labelled date of birth ("DOB: 12-03-2014") from a piece of text.
+
+    An age rule keeps its date in other words ("Born on or after 01.01.2018" -> "Born from
+    01.01.2018"), and a label without a readable date goes too. So no text that passed through
+    here can hold a date-of-birth label: tests/test_t13.py checks the committed files for one
+    before every run, and one such name (28 Dec 2026) stopped the data for three days.
+    """
+    return _BIRTH_WORDS.sub(" ", _BIRTH.sub(" ", _AGE_RULE.sub(_age_rule, str(text or ""))))
 
 
 def strip_phones(text) -> str:
