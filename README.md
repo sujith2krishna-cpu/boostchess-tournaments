@@ -25,6 +25,8 @@ made here shows up in both.
 7. Writes `data/events.json`, `data/meta.json`, the check list `data/review/dedup_review.csv`,
    the quality report `data/quality.json` and your daily to-do list `data/review.csv`
    (see "Daily review (10 minutes)").
+8. Reads the venue, fees, prizes and other details from the Google Sheet into `data/details.json`
+   (see "The details from the Google Sheet").
 
 If a source looks broken (it fails, or gives less than half of last time), the tool
 **keeps that source's previous events, notes the problem in `meta.json`, and carries
@@ -280,6 +282,7 @@ are up to date. Their times alone never cause a commit.
 - <https://sujith2krishna-cpu.github.io/boostchess-tournaments/meta.json>
 - <https://sujith2krishna-cpu.github.io/boostchess-tournaments/quality.json>
 - <https://sujith2krishna-cpu.github.io/boostchess-tournaments/review.csv>
+- <https://sujith2krishna-cpu.github.io/boostchess-tournaments/details.json>
 
 Only the `data/` folder is published. GitHub Pages sends
 `Access-Control-Allow-Origin: *`, so a web page can read the file straight from the browser;
@@ -305,7 +308,7 @@ GitHub e-mails you when a run fails. Open the run, then *Summary* and the red st
 | **Heartbeat**, "Stale data" | No source has been fetched for over 30 hours: the schedule has stopped or every source fails (the run still published the old data). | Open the Actions tab: are runs happening every 3 hours? If not, see "Pausing the schedule" (it may be switched off). If they run, read the summary of the last ones. |
 | **Heartbeat**, "Missed fetch" | A source was due for over 6 hours and nothing tried to fetch it. Almost always GitHub skipped scheduled runs (it does this when it is busy); the run that raised the alarm has usually fetched it already. | Open the Actions tab: is there a run every 3 hours? A one-off gap needs nothing. If it keeps happening, tell the developer (the schedule may need more runs). If runs happen but fetch nothing, the 12-hour rule has a bug. |
 | **Heartbeat**, "Source ... gone quiet" | One source has had no good fetch for 3 days (the run still published the data). | Look at that source's `last_error`: the site may have changed its pages or blocked us. Fix the module, or switch it off in `config/sources.json`. |
-| **Check the published files** | A published file (`events.json`, `meta.json`, `quality.json`, `review.csv`) is wrong or not reachable, the review counts in `quality.json` do not match `review.csv`, or its per-state counts do not add up to its upcoming events. | Re-run the workflow; if it repeats, check Settings → Pages. |
+| **Check the published files** | A published file (`events.json`, `meta.json`, `quality.json`, `review.csv`, `details.json`) is wrong or not reachable, the review counts in `quality.json` do not match `review.csv`, or its per-state counts do not add up to its upcoming events. | Re-run the workflow; if it repeats, check Settings → Pages. |
 
 If only *one* source fails the run still succeeds: you see a yellow warning on the run and a
 **Problems** list in the summary. The failed source keeps its old events.
@@ -346,7 +349,9 @@ press **Enable workflow**.
 - `data/review/dedup_review.csv`: the duplicate check list (written by the tool).
 - `data/quality.json`: how complete the data is (written by the tool, published).
 - `data/review.csv`: your daily to-do list (written by the tool, published).
+- `data/details.json`: the details from the Google Sheet (written by the tool, published).
 - `config/sources.json`: which sources are switched on.
+- `config/sheet.json`: the published address of the sheet's "For the site" tab (empty = switched off).
 
 ### `data/events.json`
 
@@ -468,6 +473,36 @@ cancelled, `merged_into` = `null`), by start date in Indian time, in two windows
   all) per Indian state and union territory in `by_state` (every one is listed, so a state with
   none shows `0`), plus `no_state` (an Indian event whose state is not known) and `abroad`. They
   add up to `overall.upcoming.events`; the published-files check fails if they do not.
+
+### `data/details.json` (the details from the Google Sheet)
+
+`{schema: 1, read_at, changed_at, ok, error, count, waiting: [ids], details: {listing_id: {...}}}`.
+Each tournament has only the fields filled in the sheet: `name`, `start`, `end`, `venue`, `address`, `city`,
+`organiser`, `sections`, `rounds` (a number), `time_control`, `entry_fee`, `other_fees`, `prize_fund`,
+`register_by`, `note`. `read_at` is the last good read, `changed_at` the last real change, `waiting` the
+tournaments whose row waits for a check. `ok: false` means the last read did not work (`error` says why in plain
+words) and the details are the last good ones. `events.json` and its schema do not change because of the sheet.
+
+## The details from the Google Sheet
+
+What the brochures say (venue, fees, prizes, rounds, time control, last date) is kept in a Google Sheet. Its tab
+**For the site** holds only the Ready rows and is published to the web as CSV; the address is in
+`config/sheet.json`. `scripts/sheet_details.py` reads it on **every** run (every 3 hours, or **Run workflow** for
+right now; the 12-hour rule is only for the tournament sites).
+
+- The first line must have these columns: `listing_id, name, start, end, venue, address, city, organiser, sections,
+  rounds, time_control, entry_fee, other_fees, prize_fund, register_by, note, waiting_ids`. Dates are `yyyy-mm-dd`.
+  `waiting_ids` is a list of its own down the last column; it has nothing to do with the row it is on.
+- Every value is made plain text (no HTML, no phone numbers, no e-mail addresses), at most 200 characters (the
+  note 500); rounds are 1 to 30; dates must be real. A bad value is left out and named in the run's summary; the
+  rest of the row is used. A `listing_id` that is not in `events.json` is left out and named. The same id twice:
+  the first row is used.
+- **A bad read never replaces good details.** If Google does not answer, the first line is wrong, or there are
+  fewer than half of last time's rows, the old details stay and the reason is shown (run summary, a yellow
+  warning, `error` in the file, and the Moderator page of the website). It never stops the tournament data.
+- If you removed more than half of the rows **on purpose**, delete `data/details.json` on GitHub and press
+  **Run workflow**: with no "last time" to compare with, the shorter sheet is accepted.
+- To switch it off, empty the address: `{"csv_url": ""}`.
 
 ## Daily review (10 minutes)
 

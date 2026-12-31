@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "read_at": null,
+  "changed_at": null,
+  "ok": false,
+  "error": "The sheet has not been read yet.",
+  "count": 0,
+  "waiting": [],
+  "details": {}
+}

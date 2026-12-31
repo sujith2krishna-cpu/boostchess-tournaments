@@ -62,6 +62,21 @@ shared by the web site and the Android app, so changing its shape affects both.
 - We only link to registration pages; `register_url` is set only when a page clearly labels
   it as registration.
 
+## The details from the Google Sheet (`scripts/sheet_details.py`)
+
+- Sujith's own sheet (what the brochures say), one published CSV tab, address in `config/sheet.json` (`csv_url`;
+  empty = off). Read after the build on **every** run (the 12-hour rule is for the tournament sites). Writes only
+  `data/details.json` (`schema` 1); `events.json` and `SCHEMA_VERSION` never change because of it.
+- **A problem with the sheet never stops or fails the tournament data:** the script always exits 0 and the step has
+  `continue-on-error`. A failed read, a wrong header or fewer than half of last time's rows keeps the old details,
+  with `ok: false` and a plain-words `error`.
+- Only https `docs.google.com`; redirects only to `*.google.com` / `*.googleusercontent.com`; time limit, one
+  retry, 2 MB. Every value through `clean_value()` (plain text, `strip_phones()`, limits); a bad one is left out and
+  named in the run summary (which is public: never repeat a bad value there, it may be a phone number).
+- `changed_at` and a commit only when `details` or `waiting` really changed, never for `read_at`.
+- The website only **shows** these values; it never writes them into its database. Tests use the made-up
+  `tests/fixtures/sources/sheet_details.csv`, never the real sheet.
+
 ## The daily workflow (`.github/workflows/daily.yml`)
 
 - **Never make the workflow push anything except `data/` changes.** The commit step stages
@@ -91,6 +106,7 @@ shared by the web site and the Android app, so changing its shape affects both.
 - `scripts/dedup.py` — finding the same tournament across sources and grouping it (pure).
 - `scripts/quality.py` — the quality report (`data/quality.json`) and the review list
   (`data/review.csv`), both pure; a change in either counts as a real change.
+- `scripts/sheet_details.py` — the Google Sheet's details (above).
 - `scripts/health.py` — the weekly data health report and the data alerts (pure planning, then
   GitHub issues via `scripts/github_issues.py`).
 - `scripts/places.py` — India's districts and sub-districts (LGD copy in `config/lgd/`, Government Open Data
@@ -200,7 +216,9 @@ shared by the web site and the Android app, so changing its shape affects both.
 - Telangana (`chesstelangana.com`) is **not** a source: its Terms of Service forbid spidering, crawling and
   scraping (section 12) and copying without permission (section 2). Its "TSCA Registered Players" list has
   players' details; never read it. `strip_phones()` also removes a labelled date of birth ("DOB: 12-03-2014");
-  no record field ever holds one (`tests/test_t13.py`).
+  no record field ever holds one (`tests/test_t13.py`). An age rule is not one: "Born on or after 01.01.2018"
+  becomes "Born from 01.01.2018" (`strip_birth_dates()`; `canonical()` applies it to every written event), because the
+  check on the committed files runs before every build: one such name stopped all runs from 28 to 31 Dec 2026.
 - Do not hit live sites while developing. Use `--html tests/fixtures/...` or the test suite.
 
 ## Not done yet

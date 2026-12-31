@@ -62,12 +62,24 @@ jobs:
           if [ "$FORCE" = "true" ]; then args+=(--force); fi
           python scripts/build_events.py "${args[@]}"
 
-      # Only data/ is ever committed, and only when something real changed.
+      # Our own Google Sheet, on every run (the 12-hour rule is for the tournament sites). A problem
+      # with the sheet keeps the last good details and never stops the tournament data.
+      - name: Read the details from the Google Sheet
+        id: sheet
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: >-
+          python scripts/sheet_details.py --github-output "$GITHUB_OUTPUT"
+          --summary-file "$GITHUB_STEP_SUMMARY"
+
+      # Only data/ is ever committed, and only when something real changed (in the tournament list
+      # or in the sheet's details; never for a new read time alone).
       - name: Commit the data
         id: commit
-        if: steps.build.outputs.real_changes == 'true'
+        if: steps.build.outputs.real_changes == 'true' || steps.sheet.outputs.real_changes == 'true'
         env:
-          COMMIT_MESSAGE: ${{ steps.build.outputs.commit_message }}
+          COMMIT_MESSAGE: ${{ steps.build.outputs.real_changes == 'true' && steps.build.outputs.commit_message || steps.sheet.outputs.commit_message }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -149,7 +161,7 @@ jobs:
       - name: Install requirements
         run: python -m pip install -r requirements.txt
 
-      - name: Check the published files (events, meta, quality, review list; schema version, CORS header)
+      - name: Check the published files (events, meta, quality, review list, sheet details; schema version, CORS header)
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: python scripts/verify_published.py "$PAGE_URL" --summary-file "$GITHUB_STEP_SUMMARY"
