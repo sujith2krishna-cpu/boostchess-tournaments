@@ -311,7 +311,7 @@ def test_a_wrong_address_in_the_config_is_only_a_reason_in_the_file(folder, tmp_
 def test_a_value_that_becomes_a_tag_or_a_number_only_after_cleaning_is_cleaned_too():
     for raw in ("<<b>script>x</script>", "98<i>422</i>05003 Hall", "a <b<i>> c"):
         value, _ = sd.clean_value("venue", raw)
-        assert value is None or sd.plain_text(value) == value and "script" not in value and "05003" not in value
+        assert value is None or sd.plain_text(value) == value and not sd._TAG.search(value) and "05003" not in value
 
 
 CORS = {"access-control-allow-origin": "*"}
