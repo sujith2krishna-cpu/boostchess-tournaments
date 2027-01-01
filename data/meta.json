@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:15:52+05:30",
-  "last_run_at": "2027-01-01T12:15:52+05:30",
+  "generated_at": "2027-01-01T22:50:44+05:30",
+  "last_run_at": "2027-01-01T22:50:44+05:30",
   "scraped_count": 837,
   "manual_count": 0,
   "total": 2807,
@@ -95,16 +95,16 @@
     },
     "chessfee": {
       "enabled": true,
-      "status": "skipped",
-      "message": "robots.txt of https://www.chessfee.com could not be read (Could not fetch https://www.chessfee.com/robots.txt: the server answered HTTP 503.); skipping the site to be safe.",
+      "status": "failed",
+      "message": "Could not fetch https://www.chessfee.com/tournament_ongoing.php?page=7: the server answered HTTP 503.",
       "last_success": "2026-12-31T15:15:24+05:30",
       "last_error": {
-        "at": "2027-01-01T12:15:52+05:30",
-        "message": "robots.txt of https://www.chessfee.com could not be read (Could not fetch https://www.chessfee.com/robots.txt: the server answered HTTP 503.); skipping the site to be safe."
+        "at": "2027-01-01T22:50:44+05:30",
+        "message": "Could not fetch https://www.chessfee.com/tournament_ongoing.php?page=7: the server answered HTTP 503."
       },
-      "failures_in_a_row": 1,
+      "failures_in_a_row": 2,
       "count": 44,
-      "next_due": "2027-01-01T12:15:52+05:30"
+      "next_due": "2027-01-01T22:50:44+05:30"
     },
     "chessresults_ind": {
       "enabled": true,
