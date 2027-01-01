@@ -1,132 +1,144 @@
 {
   "source": "ksca",
-  "found": 21,
+  "found": 23,
   "listing": {
-    "ksca-7461": "fcd868116bce",
-    "ksca-7514": "1001798c2fed",
-    "ksca-7520": "47461633a42b",
-    "ksca-7043": "68810692073a",
-    "ksca-7418": "17d7d5faa8df",
-    "ksca-7426": "1bdb59100042",
-    "ksca-7436": "5ee121b6b3d4",
-    "ksca-7467": "879bba9cbd55",
-    "ksca-7477": "ef810cf292dc",
-    "ksca-6884": "6bddecb99a84",
-    "ksca-7470": "c88c5b077fe4",
-    "ksca-7486": "222e1289e5df",
-    "ksca-7137": "fcae5c575f54",
-    "ksca-7449": "fbaa24440075",
-    "ksca-7456": "d2e58dcc232e",
-    "ksca-7322": "1c2e887f6747",
-    "ksca-6973": "d9892ab0b8ba",
-    "ksca-7442": "fd82f2762b2f",
-    "ksca-7144": "56529c13d6e1",
-    "ksca-7501": "7126472f253e",
-    "ksca-7491": "253d32279123",
+    "ksca-7461": "e9b95fff6244",
+    "ksca-7514": "8a581831cf5a",
+    "ksca-7520": "b25383acb211",
+    "ksca-7043": "82f478d985da",
+    "ksca-7418": "1fd0fd66ce23",
+    "ksca-7426": "b46ac53dbc05",
+    "ksca-7436": "28181f5c591d",
+    "ksca-7467": "b9a512b9e10f",
+    "ksca-7477": "ca52fdc1ec5e",
+    "ksca-6884": "6a0be7b4c936",
+    "ksca-7470": "bb6cf0846039",
+    "ksca-7531": "35eba4b1937d",
+    "ksca-7486": "2cfff0332212",
+    "ksca-7137": "4eb303ca2cf8",
+    "ksca-7449": "3f15fc01a938",
+    "ksca-7456": "711f26e43552",
+    "ksca-7322": "e7c61f6e746d",
+    "ksca-6973": "c3d0f9c0787e",
+    "ksca-7442": "d4ea341a386d",
+    "ksca-7538": "06faf7cb7be1",
+    "ksca-7144": "81e1eea343f9",
+    "ksca-7501": "66e58f23c7cd",
+    "ksca-7491": "ad276f350421",
     "event_pages": {
       "ksca-6884": {
-        "sig": "6bddecb99a84",
+        "sig": "6a0be7b4c936",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/09/DIGISIGNS-INTERNATIONAL-FIDE-RATED-OPEN-CHESS-TOURNAMENT-2027.pdf",
         "register_url": null
       },
       "ksca-6973": {
-        "sig": "d9892ab0b8ba",
+        "sig": "c3d0f9c0787e",
         "brochure_url": null,
         "register_url": null
       },
       "ksca-7043": {
-        "sig": "68810692073a",
+        "sig": "82f478d985da",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/1792243044033-15772bf2-fcac-4669-becd-acec2a3375be.pdf",
         "register_url": null
       },
       "ksca-7137": {
-        "sig": "fcae5c575f54",
-        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/1st-pixel-brochure-final.pdf",
+        "sig": "4eb303ca2cf8",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/1st-Pixel-Brochure-final-1.pdf",
         "register_url": null
       },
       "ksca-7144": {
-        "sig": "56529c13d6e1",
+        "sig": "81e1eea343f9",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/1st-Chessbinder.com-Open-FIDE-Rated-Rapid-Tournament-13th-Feb-2027.pdf",
         "register_url": null
       },
       "ksca-7322": {
-        "sig": "1c2e887f6747",
+        "sig": "e7c61f6e746d",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/11/Zenith_Brochure.pdf",
         "register_url": null
       },
       "ksca-7418": {
-        "sig": "17d7d5faa8df",
+        "sig": "1fd0fd66ce23",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/VCA_Open_Age_Tournament-1.pdf",
         "register_url": null
       },
       "ksca-7426": {
-        "sig": "1bdb59100042",
+        "sig": "b46ac53dbc05",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/25TH-BRDCA-FIDE-RAPID-a.pdf",
         "register_url": null
       },
       "ksca-7436": {
-        "sig": "5ee121b6b3d4",
+        "sig": "28181f5c591d",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/2nd-U-15-TRI-MEMORIAL-CHESS-TOURNAMENT.pdf",
         "register_url": null
       },
       "ksca-7442": {
-        "sig": "fd82f2762b2f",
+        "sig": "d4ea341a386d",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Hubli_Chess_Academy_Silver_Jubilee_Cup_Brochure.pdf",
         "register_url": null
       },
       "ksca-7449": {
-        "sig": "fbaa24440075",
+        "sig": "3f15fc01a938",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/K-L-E-Tech-Republic-Day-Cup-24-January-2027-Final.pdf",
         "register_url": null
       },
       "ksca-7456": {
-        "sig": "d2e58dcc232e",
+        "sig": "711f26e43552",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/K-L-E-Tech-Republic-Day-Cup-24-January-2027-Final.pdf",
         "register_url": null
       },
       "ksca-7461": {
-        "sig": "fcd868116bce",
+        "sig": "e9b95fff6244",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/district-selection-u07-u09-17-2027.pdf",
         "register_url": null
       },
       "ksca-7467": {
-        "sig": "879bba9cbd55",
+        "sig": "b9a512b9e10f",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Sajjan_Academy_Open_2027_QR_Digital_Brochure.pdf",
         "register_url": null
       },
       "ksca-7470": {
-        "sig": "c88c5b077fe4",
+        "sig": "bb6cf0846039",
         "brochure_url": null,
         "register_url": null
       },
       "ksca-7477": {
-        "sig": "ef810cf292dc",
+        "sig": "ca52fdc1ec5e",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/ukdca-championship2027.pdf",
         "register_url": null
       },
       "ksca-7486": {
-        "sig": "222e1289e5df",
+        "sig": "2cfff0332212",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/9TH-KHANNUR-CHESS-FESTIVAL_compressed.pdf",
         "register_url": null
       },
       "ksca-7491": {
-        "sig": "253d32279123",
+        "sig": "ad276f350421",
         "brochure_url": null,
         "register_url": null
       },
       "ksca-7501": {
-        "sig": "7126472f253e",
+        "sig": "66e58f23c7cd",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/SNG-International-compressed-1.pdf",
         "register_url": null
       },
       "ksca-7514": {
-        "sig": "1001798c2fed",
+        "sig": "8a581831cf5a",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/First-KGT-Trophy-Chess-Fee.pdf",
         "register_url": null
       },
       "ksca-7520": {
-        "sig": "47461633a42b",
+        "sig": "b25383acb211",
         "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Vishwa-games-and-puzzles.pdf",
+        "register_url": null
+      },
+      "ksca-7531": {
+        "sig": "35eba4b1937d",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Davanagere-District-Chess-Championship-2027-Brochure-with-QR.pdf",
+        "register_url": null
+      },
+      "ksca-7538": {
+        "sig": "06faf7cb7be1",
+        "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Royal-Gambit-Tournament-07th-Feb-2027-Brochure.pdf",
         "register_url": null
       }
     }
@@ -1681,7 +1693,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -1739,7 +1751,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -1795,7 +1807,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -1853,7 +1865,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -1909,7 +1921,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -1967,7 +1979,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2025,7 +2037,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2083,7 +2095,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2139,7 +2151,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2195,7 +2207,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2253,7 +2265,63 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "ksca-7531",
+      "codes": [],
+      "name": "Davanagere District Chess Championship 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "place_text": "Vidyanagara Lions Seva Bhavana, LIC Colony, Vidyanagar, Davanagere, Karnataka",
+      "state": "Karnataka",
+      "city": "Davanagere",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Davanagere-District-Chess-Championship-2027-Brochure-with-QR.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/davanagere-district-chess-championship-2027/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/davanagere-district-chess-championship-2027/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7531",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": [
+          "District Selection Tournamnets"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2312,7 +2380,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2329,7 +2397,7 @@
       "state": "Karnataka",
       "city": "Mysuru",
       "country": "IN",
-      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/10/1st-pixel-brochure-final.pdf",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/1st-Pixel-Brochure-final-1.pdf",
       "source": "ksca",
       "source_url": "https://karnatakachess.com/tournaments/1st-pixel-all-india-open-fide-rated-rapid-chess-tournament-2027/",
       "sources": [
@@ -2370,7 +2438,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2428,7 +2496,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2486,7 +2554,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2544,7 +2612,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2600,7 +2668,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2658,7 +2726,65 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "ksca-7538",
+      "codes": [],
+      "name": "Royal Gambit Rapid Chess Championship 2027 (Age & Open Category)",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "place_text": "Silicon City Academy of Secondary Education, KUMAR NURSERY, Off, Kanakapura Rd, New Bank Colony, 8th Phase, Konanakunte, Bengaluru, Karnataka, India",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "country": "IN",
+      "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/Royal-Gambit-Tournament-07th-Feb-2027-Brochure.pdf",
+      "source": "ksca",
+      "source_url": "https://karnatakachess.com/tournaments/royal-gambit-rapid-chess-championship-2027-age-open-category/",
+      "sources": [
+        {
+          "source": "ksca",
+          "source_url": "https://karnatakachess.com/tournaments/royal-gambit-rapid-chess-championship-2027-age-open-category/",
+          "register_url": null
+        }
+      ],
+      "listed_by": "ksca",
+      "verified": true,
+      "group_id": "ksca-7538",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": [
+          "Monthly Tournaments"
+        ]
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2716,7 +2842,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2772,7 +2898,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
@@ -2830,7 +2956,7 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
