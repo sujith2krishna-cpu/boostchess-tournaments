@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T05:02:45+05:30",
+  "generated_at": "2027-01-02T19:06:02+05:30",
   "events": [
     {
       "id": "aicf-461056",
@@ -71528,7 +71528,7 @@
       "dates_from": null,
       "first_seen": "2026-12-08",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112271,7 +112271,7 @@
       "dates_from": null,
       "first_seen": "2026-12-24",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112327,7 +112327,7 @@
       "dates_from": null,
       "first_seen": "2026-12-24",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -112381,7 +112381,7 @@
       "dates_from": null,
       "first_seen": "2026-12-24",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -139099,7 +139099,7 @@
       "dates_from": null,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -139276,7 +139276,7 @@
     {
       "id": "chessresults_ind-1572327",
       "codes": [],
-      "name": "[OPEN] One Day Rapid Chess Tournament 2027 Organised by PMC Corporator Shri. Sunilji Pande ENTRY CLOSED",
+      "name": "[OPEN] One Day Rapid Chess Tournament 2027 Organised by PMC Corporator Shri. Sunilji Pande",
       "start": "2027-01-02",
       "end": "2027-01-02",
       "place_text": "Ashwamedh Hall, Erandwane, Pune",
@@ -139557,7 +139557,7 @@
       "dates_from": null,
       "first_seen": "2026-12-28",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -139732,7 +139732,7 @@
       "dates_from": null,
       "first_seen": "2026-12-28",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -139788,7 +139788,7 @@
       "dates_from": null,
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -139971,7 +139971,7 @@
     {
       "id": "chessresults_ind-1575837",
       "codes": [],
-      "name": "KHUMTAI RAPID CHESS TOURNAMENT ,02/01/2027,VENUE-KHUMTAI FLOWER FESTIVAL JUGIBARI,STARTING TIME9.30AM, ENTRY CLOSED",
+      "name": "KHUMTAI RAPID CHESS TOURNAMENT ,02/01/2027,VENUE-KHUMTAI FLOWER FESTIVAL JUGIBARI,STARTING TIME9.30AM,",
       "start": "2027-01-02",
       "end": "2027-01-02",
       "place_text": null,
@@ -140027,7 +140027,7 @@
     {
       "id": "chessresults_ind-1576136",
       "codes": [],
-      "name": "Salem District Open Chess Championship Tournament-2027; 1st Round at 9.00AM on 02/01/2027",
+      "name": "Salem District Open Chess Championship Tournament-2027",
       "start": "2027-01-02",
       "end": "2027-01-02",
       "place_text": "Glazebrooke M.H.S. School, Nagaramalai Adivaram,Reddiyur, Salem-636004",
@@ -140186,7 +140186,7 @@
       "dates_from": null,
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -140195,7 +140195,7 @@
     {
       "id": "chessresults_ind-1577383",
       "codes": [],
-      "name": "Veerapandiya Kattabomman 267th Birthday Celebration Phoenix Chess Academy 1st VNR District Level Chess Tournament - Under 10",
+      "name": "Under 10 Veerapandiya Kattabomman 267th Birthday Celebration Phoenix Chess Academy 1st VNR District Level Chess Tournament",
       "start": "2027-01-02",
       "end": "2027-01-02",
       "place_text": "Veera Pandiya Kattapomman Marriage Hall, Pillaiyarnatham",
@@ -140302,7 +140302,7 @@
       "dates_from": null,
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -140449,6 +140449,566 @@
       "results_url": "https://chess-results.com/tnr1577484.aspx?lan=1",
       "registration_deadline": null,
       "organiser": "Laxmi Organic Industries",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577627",
+      "codes": [],
+      "name": "Monthly Rapid Chess Tournament at town Center Bicholim-Goa",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": "2nd Floor Bicholim Town Centre Building",
+      "state": "Goa",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577627.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577627.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577627",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577627.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Shri Adinath Chess Academy Bicholim",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577652",
+      "codes": [],
+      "name": "Human brain vs TCEC ... Year 2040. Attempt 1. Human 1 ... Game coverage - pgn, photo gallery and website",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577652.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577652.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577652",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577652.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "chess-technik",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577686",
+      "codes": [],
+      "name": "FORWARD CHESS ACADAMY U-12 CHESS TOURNAMENT 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577686.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577686.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577686",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577686.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "FORWARD CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U12"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577754",
+      "codes": [],
+      "name": "venture chess academy (weekly tournament 1st batch)",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577754.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577754.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577754",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577754.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577756",
+      "codes": [],
+      "name": "venture basic level (basic level)",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577756.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577756.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577756",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577756.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577767",
+      "codes": [],
+      "name": "KANNUR DISTRICT BLITZ SELECTION CHESS CHAMPIONSHIP 2026-27",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": "Govt. Brennen College Thalassery",
+      "state": "Kerala",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577767.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577767.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577767",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577767.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "blitz"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577777",
+      "codes": [],
+      "name": "Ist CAPE CHESS ACADEMY RAPID CHESS TOURNAMENT 2027 CCA PLAYERS ONLY",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": "68, CHIDAMBARA NAGER, KOTTAR, NAGERCOIL",
+      "state": "Tamil Nadu",
+      "city": "NAGERCOIL",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577777.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577777.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577777",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577777.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577820",
+      "codes": [],
+      "name": "REGULAR PLAYING SESSION 167( TOURNAMENT TRAINING IN COGNIZANCE ACADEMY)",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": "COGNIZANCE ACADEMY EDAPPALLY",
+      "state": "Kerala",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577820.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577820.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577820",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577820.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "COGNIZANCE ACADEMY",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577846",
+      "codes": [],
+      "name": "KOZHIKODE CHANAKYA SATURDAY CLUB",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": "KOZHIKODE",
+      "state": "Kerala",
+      "city": "KOZHIKODE",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577846.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577846.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577846",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577846.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577888",
+      "codes": [],
+      "name": "2nd CAPE CHESS ACADEMY RAPID CHESS TOURNAMENT 2027 CCA PLAYERS ONLY",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "place_text": "68, CHIDAMBARA NAGER, KOTTAR, NAGERCOIL",
+      "state": "Tamil Nadu",
+      "city": "NAGERCOIL",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577888.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577888.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577888",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577888.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": null,
       "tags": {
         "formats": [
           "rapid"
@@ -140727,7 +141287,7 @@
       "dates_from": null,
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -140785,7 +141345,7 @@
       "dates_from": null,
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -140843,7 +141403,7 @@
       "dates_from": null,
       "first_seen": "2026-12-19",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -140901,7 +141461,7 @@
       "dates_from": null,
       "first_seen": "2026-12-19",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -141022,7 +141582,7 @@
     {
       "id": "chessresults_ind-1567588",
       "codes": [],
-      "name": "Katak District Chess Championship-2026 #Senior",
+      "name": "Kataka District Chess Championship-2026 #Senior",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "place_text": "Christ Mahavidyalaya, Chandi Chowk. Cuttack",
@@ -141047,7 +141607,7 @@
       "register_url": "https://forms.gle/XhxnQ7ay9c8P25Ur7",
       "results_url": "https://chess-results.com/tnr1567588.aspx?lan=1",
       "registration_deadline": null,
-      "organiser": "Katak District Chess Association",
+      "organiser": "Kataka District Chess Association",
       "tags": {
         "formats": [
           "rapid"
@@ -141134,7 +141694,7 @@
     {
       "id": "chessresults_ind-1571362",
       "codes": [],
-      "name": "👑TIRUPUR DISTRICT OPEN SELECTION CHESS CHAMPIONSHIP 2027 on 02.01.2027 & 03.01.2027; FOR ENTRIES [ ] Reporting Time 8.30 AM",
+      "name": "👑TIRUPUR DISTRICT OPEN SELECTION CHESS CHAMPIONSHIP 2027 on 02.01.2027 & 03.01.2027; 6th Round Starts @ 9.30 AM",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "place_text": "Frontline Newgen International School, Sheriff Colony, Tirupur",
@@ -141691,7 +142251,7 @@
       "dates_from": null,
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -142019,6 +142579,120 @@
         "age": [
           "U17"
         ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577683",
+      "codes": [],
+      "name": "♔ U 15 ♔ ADCC ♔ ARIYALUR DISTRICT CHAMPIONSHIP ♔ ( FOR STATE OPEN SELECTION TOURNAMENT)",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "place_text": "MONTFORT METRIC HR. SEC. SCHOOL, ARIYALUR",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577683.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577683.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577683",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577683.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "ARIYALUR DISTRICT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577687",
+      "codes": [],
+      "name": "♔ F15 ♔ ADCC ♔ ARIYALUR DISTRICT CHAMPIONSHIP ♔ ( FOR STATE OPEN SELECTION TOURNAMENT)",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "place_text": "MONTFORT METRIC HR. SEC. SCHOOL, ARIYALUR",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577687.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577687.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577687",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577687.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "ARIYALUR DISTRICT CHESS CIRCLE",
+      "tags": {
+        "formats": [
+          "classical"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
         "open": true,
         "girls": null,
         "categories": []
@@ -142480,7 +143154,7 @@
       "dates_from": null,
       "first_seen": "2026-12-28",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -142781,7 +143455,7 @@
       "dates_from": null,
       "first_seen": "2026-12-16",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -142893,7 +143567,7 @@
       "dates_from": null,
       "first_seen": "2026-12-10",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143004,6 +143678,67 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
+      "last_seen": "2027-01-02",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1566102",
+      "codes": [],
+      "name": "COSMOPOLITAN CLUB PRESENTS Children's Chess Tournament for Under 08 / 10 / 12 / U15 @ Cosmopolitan Club on 03/01/2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Cosmopolitan Club, Chennai",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1566102.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1566102.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1566102",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1566102.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "64 Squares Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U8",
+          "U10",
+          "U12",
+          "U15"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,
@@ -143180,6 +143915,118 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1569657",
+      "codes": [],
+      "name": "F09 GIRLS👑03.01.2027(Sunday)-வீ த லீடர்ஸ் அமைப்பு நடத்தும் கரூர் மாவட்ட அளவிலான மாபெரும் சதுரங்க போட்டி, நுழைவு கட்டணம் இலவசம்-Round",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Venue : பெரிய கொங்கு திருமண மண்டபம், சென்னை சில்க்ஸ் அருகில், கரூர்",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1569657.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1569657.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1569657",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1569657.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "We the Leaders Foundation, Karur",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1569662",
+      "codes": [],
+      "name": "F17 GIRLS👑03.01.2027(Sunday)-வீ த லீடர்ஸ் அமைப்பு நடத்தும் கரூர் மாவட்ட அளவிலான மாபெரும் சதுரங்க போட்டி, நுழைவு கட்டணம் இலவசம்-Round",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Venue : பெரிய கொங்கு திருமண மண்டபம், சென்னை சில்க்ஸ் அருகில், கரூர்",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1569662.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1569662.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1569662",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1569662.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "We the Leaders Foundation, Karur",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": null,
+        "girls": true,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1569663",
       "codes": [],
       "name": "U09 BOYS👑03.01.2027(Sunday)-வீ த லீடர்ஸ் அமைப்பு நடத்தும் கரூர் மாவட்ட அளவிலான மாபெரும் சதுரங்க போட்டி, நுழைவு கட்டணம் இலவசம்-Round",
@@ -143230,8 +144077,66 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1569665",
+      "codes": [],
+      "name": "U11 BOYS👑03.01.2027(Sunday)-வீ த லீடர்ஸ் அமைப்பு நடத்தும் கரூர் மாவட்ட அளவிலான மாபெரும் சதுரங்க போட்டி, நுழைவு கட்டணம் இலவசம்-Round",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Venue : பெரிய கொங்கு திருமண மண்டபம், சென்னை சில்க்ஸ் அருகில், கரூர்",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1569665.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1569665.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1569665",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1569665.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "We the Leaders Foundation, Karur",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U11"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143288,8 +144193,122 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1569672",
+      "codes": [],
+      "name": "U17 BOYS👑03.01.2027(Sunday)-வீ த லீடர்ஸ் அமைப்பு நடத்தும் கரூர் மாவட்ட அளவிலான மாபெரும் சதுரங்க போட்டி, நுழைவு கட்டணம் இலவசம்-Round",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Venue : பெரிய கொங்கு திருமண மண்டபம், சென்னை சில்க்ஸ் அருகில், கரூர்",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1569672.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1569672.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1569672",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1569672.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "We the Leaders Foundation, Karur",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U17"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1569674",
+      "codes": [],
+      "name": "OPEN👑03.01.2027(Sunday)-வீ த லீடர்ஸ் அமைப்பு நடத்தும் கரூர் மாவட்ட அளவிலான மாபெரும் சதுரங்க போட்டி, நுழைவு கட்டணம் இலவசம்-Round",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Venue : பெரிய கொங்கு திருமண மண்டபம், சென்னை சில்க்ஸ் அருகில், கரூர்",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1569674.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1569674.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1569674",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1569674.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "We the Leaders Foundation, Karur",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143466,12 +144485,70 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1571635",
+      "codes": [],
+      "name": "2nd Riverdale World School Raipur Open Chess Tournament 2027 {U-10 ]}",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Riverdale World School Kabir Nagar ,Raipur",
+      "state": "Chhattisgarh",
+      "city": "Raipur",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571635.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571635.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1571635",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571635.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Chess Shala { Classes by ...FI Rohit Yadav ]",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U10"
+        ],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1571819",
       "codes": [],
       "name": "3rd Jan, 2027 OPEN PRIZE MONEY CHESS TOURNAMENT Pragathi Nagar, Hyd. Y.M.ARJUN",
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "place_text": "https://maps.app.goo.gl/YCPUDyt1LRFAadh38",
+      "place_text": "https://maps.app.goo.gl/WpvJpmnrDqF4H5W5A",
       "state": "Telangana",
       "city": null,
       "country": "IN",
@@ -143514,8 +144591,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143527,7 +144604,7 @@
       "name": "3rd Jan, 2027 U-08 PRIZE MONEY CHESS TOURNAMENT Pragathi Nagar, Hyd. Y.M.ARJUN",
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "place_text": "https://maps.app.goo.gl/YCPUDyt1LRFAadh38",
+      "place_text": "https://maps.app.goo.gl/WpvJpmnrDqF4H5W5A",
       "state": "Telangana",
       "city": null,
       "country": "IN",
@@ -143572,8 +144649,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143585,7 +144662,7 @@
       "name": "3rd Jan, 2027 U-12 PRIZE MONEY CHESS TOURNAMENT Pragathi Nagar, Hyd. Y.M.ARJUN",
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "place_text": "https://maps.app.goo.gl/YCPUDyt1LRFAadh38",
+      "place_text": "https://maps.app.goo.gl/WpvJpmnrDqF4H5W5A",
       "state": "Telangana",
       "city": null,
       "country": "IN",
@@ -143630,8 +144707,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143643,7 +144720,7 @@
       "name": "3rd Jan, 2027 U-15 PRIZE MONEY CHESS TOURNAMENT Pragathi Nagar, Hyd. Y.M.ARJUN",
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "place_text": "https://maps.app.goo.gl/YCPUDyt1LRFAadh38",
+      "place_text": "https://maps.app.goo.gl/WpvJpmnrDqF4H5W5A",
       "state": "Telangana",
       "city": null,
       "country": "IN",
@@ -143688,8 +144765,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143803,7 +144880,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143859,7 +144936,7 @@
       "dates_from": null,
       "first_seen": "2026-12-22",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -143917,7 +144994,7 @@
       "dates_from": null,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -144553,8 +145630,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145021,6 +146098,64 @@
       "overridden": null
     },
     {
+      "id": "chessresults_ind-1573310",
+      "codes": [],
+      "name": "SWAMI VIVEKANANDA YUVA CUP 2027, DHUPGURI @ U-08",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "BHOR ACADEMY BHOWAL PARA DHUPGURI",
+      "state": "West Bengal",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1573310.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1573310.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1573310",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1573310.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "DHUPGURI CHESS PLAYER'S GUARDIANS ASSOCIATION",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U8"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
       "id": "chessresults_ind-1573550",
       "codes": [],
       "name": "Nagpur District Under-09 Girls",
@@ -145071,8 +146206,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145185,8 +146320,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145246,8 +146381,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145307,8 +146442,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145363,8 +146498,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145524,6 +146659,62 @@
         "age": [
           "U17"
         ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1575099",
+      "codes": [],
+      "name": "SFA 1st District level Chess TMT",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "San Academy - Pallikaranai",
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1575099.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1575099.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1575099",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1575099.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "SFA Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
         "open": null,
         "girls": null,
         "categories": []
@@ -145706,7 +146897,7 @@
       "dates_from": null,
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -145931,8 +147122,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -146048,7 +147239,7 @@
       "dates_from": null,
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -146106,7 +147297,7 @@
       "dates_from": null,
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -146150,6 +147341,62 @@
         "age": [
           "U17"
         ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1576519",
+      "codes": [],
+      "name": "WARANGAL CHESS CIRCUIT EDITION-3 RAPID CHESS TOURNAMENT-2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "90’s cafe, X, Postal Colony, Subedari, Hanamkonda, Telangana 506001, India",
+      "state": "Telangana",
+      "city": "Hanamkonda",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1576519.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1576519.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1576519",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1576519.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "SRIKANTH MYAKALA",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
         "open": null,
         "girls": null,
         "categories": []
@@ -146278,7 +147525,7 @@
       "dates_from": null,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -146566,7 +147813,7 @@
       "dates_from": null,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -146796,7 +148043,7 @@
       "dates_from": null,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -146839,6 +148086,404 @@
         "fide_how": null,
         "age": [],
         "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577884",
+      "codes": [],
+      "name": "COSMOPOLITAN CLUB PRESENTS Children's Chess Tournament for Under 08 @ Cosmopolitan Club on 03/01/2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Cosmopolitan Club, Chennai",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577884.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577884.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577884",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577884.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "64 Squares Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U8"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577885",
+      "codes": [],
+      "name": "COSMOPOLITAN CLUB PRESENTS Children's Chess Tournament for Under 10 @ Cosmopolitan Club on 03/01/2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Cosmopolitan Club, Chennai",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577885.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577885.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577885",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577885.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "64 Squares Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U10"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577886",
+      "codes": [],
+      "name": "COSMOPOLITAN CLUB PRESENTS Children's Chess Tournament for Under 12 @ Cosmopolitan Club on 03/01/2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Cosmopolitan Club, Chennai",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577886.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577886.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577886",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577886.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "64 Squares Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U12"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577887",
+      "codes": [],
+      "name": "COSMOPOLITAN CLUB PRESENTS Children's Chess Tournament for Under 15 @ Cosmopolitan Club on 03/01/2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "Cosmopolitan Club, Chennai",
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577887.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577887.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577887",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577887.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "64 Squares Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U15"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577898",
+      "codes": [],
+      "name": "PR MEMORIAL CHESS TOURNAMENT 2027 CATEGORY A (OPEN)",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": "PR Memorial Higher Secondary School Panur (Kannur District)",
+      "state": "Kerala",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577898.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577898.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577898",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577898.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "PR Memorial Trust, in association with Chess Association Kannur",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577900",
+      "codes": [],
+      "name": "U08B PULAVAR M. KRISHNAKANTHAN MEMORIAL TIRUVANNAMALAI DISTRICT LEVEL CHESS TMT",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": null,
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577900.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577900.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577900",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577900.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "SRI NARPAVI CHESS ACADENY POLUR",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U8"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1577907",
+      "codes": [],
+      "name": "U08B PULAVAR M. KRISHNAKANTHAN MEMORIAL TIRUVANNAMALAI DISTRICT LEVEL CHESS TMT",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "place_text": null,
+      "state": "Tamil Nadu",
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1577907.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1577907.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1577907",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1577907.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "SRI NARPAVI CHESS ACADENY POLUR",
+      "tags": {
+        "formats": [],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U8"
+        ],
+        "open": null,
         "girls": null,
         "categories": []
       },
@@ -147547,62 +149192,6 @@
       "overridden": null
     },
     {
-      "id": "chessresults_ind-1570844",
-      "codes": [],
-      "name": "Assam Youth Festival Open Rapid Chess Competition Tezpur, 2027",
-      "start": "2027-01-06",
-      "end": "2027-01-06",
-      "place_text": "Joimoti Feild,Tezpur",
-      "state": "Assam",
-      "city": null,
-      "country": "IN",
-      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1570844&Uid=1",
-      "source": "chessresults_ind",
-      "source_url": "https://chess-results.com/tnr1570844.aspx?lan=1",
-      "sources": [
-        {
-          "source": "chessresults_ind",
-          "source_url": "https://chess-results.com/tnr1570844.aspx?lan=1",
-          "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSfhotV5mc9KqFTDnBxLKv0TM3IpdCp1cUpaRJGohJ49GUGqhg/viewform?usp=publish-editor"
-        }
-      ],
-      "listed_by": "chess-results",
-      "verified": false,
-      "group_id": "chessresults_ind-1570844",
-      "merged_into": null,
-      "also_listed_on": [],
-      "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSfhotV5mc9KqFTDnBxLKv0TM3IpdCp1cUpaRJGohJ49GUGqhg/viewform?usp=publish-editor",
-      "results_url": "https://chess-results.com/tnr1570844.aspx?lan=1",
-      "registration_deadline": null,
-      "organiser": "Natraj Kala Kendra, Tezpur",
-      "tags": {
-        "formats": [
-          "rapid"
-        ],
-        "fide_rated": null,
-        "fide_how": null,
-        "age": [],
-        "open": true,
-        "girls": null,
-        "categories": []
-      },
-      "flags": {
-        "dates_suspect": false,
-        "code_expanded": false,
-        "code_unclear": false,
-        "possible_duplicate_of": null
-      },
-      "raw_dates": null,
-      "dates_from": null,
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "gone_from_source": true,
-      "cancelled": false,
-      "hidden": false,
-      "note": null,
-      "overridden": null
-    },
-    {
       "id": "aicf-516673",
       "codes": [
         "516673"
@@ -147653,6 +149242,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1570844",
+      "codes": [],
+      "name": "Assam Youth Festival Open Rapid Chess Competition Tezpur, 2027",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "place_text": "Joimoti Feild,Tezpur",
+      "state": "Assam",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1570844&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1570844.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1570844.aspx?lan=1",
+          "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSfhotV5mc9KqFTDnBxLKv0TM3IpdCp1cUpaRJGohJ49GUGqhg/viewform?usp=publish-editor"
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1570844",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSfhotV5mc9KqFTDnBxLKv0TM3IpdCp1cUpaRJGohJ49GUGqhg/viewform?usp=publish-editor",
+      "results_url": "https://chess-results.com/tnr1570844.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Natraj Kala Kendra, Tezpur",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2026-12-31",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,
@@ -147881,8 +149526,66 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1576360",
+      "codes": [],
+      "name": "UNDER-11 LEARNERS CUP 2027",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "place_text": null,
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1576360.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1576360.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1576360",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1576360.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "LEARNERS CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [
+          "U11"
+        ],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -148299,7 +150002,7 @@
       "dates_from": null,
       "first_seen": "2026-12-02",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -148814,6 +150517,11 @@
           "source": "ksca",
           "source_url": "https://karnatakachess.com/tournaments/25th-brdca-all-india-open-fide-rated-rapid-chess-tournament-2027/",
           "register_url": null
+        },
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
+          "register_url": "https://circlechess.com/events/tournaments/Karnataka/Bengaluru/25th-BRDCA-Open-All-India-Open-Fide-Rated-Rapid-Chess-Tou"
         }
       ],
       "listed_by": "aicf",
@@ -148827,12 +150535,19 @@
           "register_url": null,
           "results_url": null,
           "brochure_url": "https://karnatakachess.com/wp-content/uploads/2026/12/25TH-BRDCA-FIDE-RAPID-a.pdf"
+        },
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
+          "register_url": "https://circlechess.com/events/tournaments/Karnataka/Bengaluru/25th-BRDCA-Open-All-India-Open-Fide-Rated-Rapid-Chess-Tou",
+          "results_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
+          "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1561180&Uid=1"
         }
       ],
-      "register_url": null,
-      "results_url": null,
+      "register_url": "https://circlechess.com/events/tournaments/Karnataka/Bengaluru/25th-BRDCA-Open-All-India-Open-Fide-Rated-Rapid-Chess-Tou",
+      "results_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
       "registration_deadline": null,
-      "organiser": null,
+      "organiser": "BRDCA",
       "tags": {
         "formats": [
           "rapid"
@@ -149873,6 +151588,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1561180",
+      "codes": [
+        "514263"
+      ],
+      "name": "25th BRDCA ALL INDIA OPEN FIDE RATED RAPID CHESS TOURNAMENT 2027 EVENT CODE: 514263/KA/2027 . KSCA/G171/2627/A",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "place_text": null,
+      "state": "Karnataka",
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1561180&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
+          "register_url": "https://circlechess.com/events/tournaments/Karnataka/Bengaluru/25th-BRDCA-Open-All-India-Open-Fide-Rated-Rapid-Chess-Tou"
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "aicf-514263",
+      "merged_into": "aicf-514263",
+      "also_listed_on": [],
+      "register_url": "https://circlechess.com/events/tournaments/Karnataka/Bengaluru/25th-BRDCA-Open-All-India-Open-Fide-Rated-Rapid-Chess-Tou",
+      "results_url": "https://chess-results.com/tnr1561180.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "BRDCA",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,
@@ -151006,7 +152779,7 @@
       "dates_from": null,
       "first_seen": "2026-12-08",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -151954,7 +153727,7 @@
       "state": "Kerala",
       "city": "Ernakulam",
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://www.keralachessassociation.com/storage/tournaments/a0fYc9NIUFkQDkYTh2dGiFOSzxfbrVHpP4wqz0sZ.pdf",
       "source": "kca",
       "source_url": "https://www.keralachessassociation.com/events/754",
       "sources": [
@@ -152143,7 +153916,7 @@
       "state": "West Bengal",
       "city": null,
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://aicf.in/wp-content/uploads/2027/01/Rapid-Rating-Chess-Brochure-2027.pdf",
       "source": "aicf",
       "source_url": "https://aicf.in/all-events/",
       "sources": [
@@ -153140,23 +154913,36 @@
           "source": "aicf",
           "source_url": "https://aicf.in/all-events/",
           "register_url": null
+        },
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
+          "register_url": null
         }
       ],
       "listed_by": "aicf",
       "verified": true,
       "group_id": "aicf-516027",
       "merged_into": null,
-      "also_listed_on": [],
+      "also_listed_on": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
+          "register_url": null,
+          "results_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
+          "brochure_url": null
+        }
+      ],
       "register_url": null,
-      "results_url": null,
+      "results_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
       "registration_deadline": null,
-      "organiser": null,
+      "organiser": "Danne's Chess Academy",
       "tags": {
         "formats": [
           "rapid"
         ],
-        "fide_rated": null,
-        "fide_how": null,
+        "fide_rated": true,
+        "fide_how": "stated",
         "age": [],
         "open": true,
         "girls": null,
@@ -153171,6 +154957,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1571328",
+      "codes": [
+        "516027"
+      ],
+      "name": "NTR Memorial All India Open Fide Rapid Rating Chess Tournament 2027 Event Code: 516027/AP(R)/2027 - On 18th January 2027 @ Vijayawada, AP.",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "place_text": "Fr. Devaiah Auditorium, Andhra Loyola College, Vijayawada, Andhra Pradesh.",
+      "state": "Andhra Pradesh",
+      "city": "Vijayawada",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
+          "register_url": null
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "aicf-516027",
+      "merged_into": "aicf-516027",
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": "https://chess-results.com/tnr1571328.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "Danne's Chess Academy",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,
@@ -153300,8 +155144,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -153488,8 +155332,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -154164,7 +156008,7 @@
       "dates_from": null,
       "first_seen": "2026-12-21",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -154947,7 +156791,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -155114,6 +156958,62 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-22",
+      "last_seen": "2027-01-02",
+      "gone_from_source": true,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "chessresults_ind-1570417",
+      "codes": [],
+      "name": "RK CHESS ACADEMY 3rd OPEN CHESS TOURNAMENT- 2027,Cash Prizes Worth 42,000, Entry fee 500, For Registrations , Free Lunch for All players.",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "place_text": "Afflatus Gobal School (AGS) Anantapuramu",
+      "state": null,
+      "city": null,
+      "country": "IN",
+      "brochure_url": "https://chess-results.com/UploadData.aspx?lan=1&tnr=1570417&Uid=1",
+      "source": "chessresults_ind",
+      "source_url": "https://chess-results.com/tnr1570417.aspx?lan=1",
+      "sources": [
+        {
+          "source": "chessresults_ind",
+          "source_url": "https://chess-results.com/tnr1570417.aspx?lan=1",
+          "register_url": "https://www.rkchessacademy.in/tournament"
+        }
+      ],
+      "listed_by": "chess-results",
+      "verified": false,
+      "group_id": "chessresults_ind-1570417",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": "https://www.rkchessacademy.in/tournament",
+      "results_url": "https://chess-results.com/tnr1570417.aspx?lan=1",
+      "registration_deadline": null,
+      "organiser": "RK CHESS ACADEMY",
+      "tags": {
+        "formats": [
+          "rapid"
+        ],
+        "fide_rated": null,
+        "fide_how": null,
+        "age": [],
+        "open": true,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,
@@ -155729,8 +157629,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -158282,7 +160182,7 @@
       "codes": [
         "510448"
       ],
-      "name": "31 JAN 2027; ICC-CHESSFEE International FIDE Rapid Rating Open Chess Tournament - 6th Edition; Pirize Rs. 3 Lacs; 268 Prizes;117 CASH;Early Bird Fee - Rs. 1350",
+      "name": "31 JAN-COIMBATORE - ICC-CHESSFEE International FIDE Rapid Rating Open Chess Tmt - 6th Edition; 268 Prizes;117 Cash (30 Cash Prizes for Age Category+95 Trophies",
       "start": "2027-01-31",
       "end": "2027-01-31",
       "place_text": "Sri Krishna Gounder Kalayana Mandapam, Ganapathy, Coimbatore, Tamil Nadu–641006",
@@ -158328,8 +160228,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2027-01-01",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -161003,7 +162903,7 @@
       "dates_from": null,
       "first_seen": "2026-12-14",
       "last_seen": "2027-01-02",
-      "gone_from_source": false,
+      "gone_from_source": true,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -163149,8 +165049,8 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
-      "gone_from_source": true,
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
       "cancelled": false,
       "hidden": false,
       "note": null,
@@ -164042,6 +165942,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "kca-755-CAK-2027",
+      "codes": [
+        "755/CAK/2027"
+      ],
+      "name": "SHORNUR CHESS ACADEMY FIRST BLITZ TOURNAMENT 2027",
+      "start": "2027-04-27",
+      "end": "2027-04-27",
+      "place_text": "SHORNUR CHESS ACADEMY, THIYYANUR TOWER, SHORNUR, 679121, Palakkad, Kerala",
+      "state": "Kerala",
+      "city": "Palakkad",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "kca",
+      "source_url": "https://www.keralachessassociation.com/events/755",
+      "sources": [
+        {
+          "source": "kca",
+          "source_url": "https://www.keralachessassociation.com/events/755",
+          "register_url": null
+        }
+      ],
+      "listed_by": "kca",
+      "verified": true,
+      "group_id": "kca-755-CAK-2027",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "blitz"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,

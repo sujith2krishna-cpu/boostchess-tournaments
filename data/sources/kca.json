@@ -1,10 +1,10 @@
 {
   "source": "kca",
-  "found": 20,
+  "found": 21,
   "listing": {
     "kca-752-CAK-2026": "ca45dcdcbe4b",
     "kca-741-CAK-2026": "f249508e7801",
-    "kca-754-CAK-2027": "81374647576a",
+    "kca-754-CAK-2027": "cf73302b3b08",
     "kca-737-CAK-2026": "1a6ef2ca5067",
     "kca-753-CAK-2026": "021031bc5390",
     "kca-750-CAK-2026": "15ce4200af66",
@@ -13,6 +13,7 @@
     "kca-730-CAK-2026": "238ae8e1276d",
     "kca-745-CAK-2026": "981a40fd1a68",
     "kca-751-CAK-2026": "c142e160d137",
+    "kca-755-CAK-2027": "72962f3ee02c",
     "kca-749-CAK-2026": "27291366acc5",
     "kca-740-CAK-2026": "ed52126da43f",
     "kca-748-CAK-2026": "4590194fb5c0",
@@ -1136,7 +1137,7 @@
       "state": "Kerala",
       "city": "Ernakulam",
       "country": "IN",
-      "brochure_url": null,
+      "brochure_url": "https://www.keralachessassociation.com/storage/tournaments/a0fYc9NIUFkQDkYTh2dGiFOSzxfbrVHpP4wqz0sZ.pdf",
       "source": "kca",
       "source_url": "https://www.keralachessassociation.com/events/754",
       "sources": [
@@ -1645,6 +1646,64 @@
       "raw_dates": null,
       "dates_from": null,
       "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "gone_from_source": false,
+      "cancelled": false,
+      "hidden": false,
+      "note": null,
+      "overridden": null
+    },
+    {
+      "id": "kca-755-CAK-2027",
+      "codes": [
+        "755/CAK/2027"
+      ],
+      "name": "SHORNUR CHESS ACADEMY FIRST BLITZ TOURNAMENT 2027",
+      "start": "2027-04-27",
+      "end": "2027-04-27",
+      "place_text": "SHORNUR CHESS ACADEMY, THIYYANUR TOWER, SHORNUR, 679121, Palakkad, Kerala",
+      "state": "Kerala",
+      "city": "Palakkad",
+      "country": "IN",
+      "brochure_url": null,
+      "source": "kca",
+      "source_url": "https://www.keralachessassociation.com/events/755",
+      "sources": [
+        {
+          "source": "kca",
+          "source_url": "https://www.keralachessassociation.com/events/755",
+          "register_url": null
+        }
+      ],
+      "listed_by": "kca",
+      "verified": true,
+      "group_id": "kca-755-CAK-2027",
+      "merged_into": null,
+      "also_listed_on": [],
+      "register_url": null,
+      "results_url": null,
+      "registration_deadline": null,
+      "organiser": null,
+      "tags": {
+        "formats": [
+          "blitz"
+        ],
+        "fide_rated": true,
+        "fide_how": "stated",
+        "age": [],
+        "open": null,
+        "girls": null,
+        "categories": []
+      },
+      "flags": {
+        "dates_suspect": false,
+        "code_expanded": false,
+        "code_unclear": false,
+        "possible_duplicate_of": null
+      },
+      "raw_dates": null,
+      "dates_from": null,
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "gone_from_source": false,
       "cancelled": false,
